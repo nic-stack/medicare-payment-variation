@@ -1,0 +1,11 @@
+hcpcs_code,procedure_name,procedure_category
+99213,Established patient visit (low complexity),Office visits
+99214,Established patient visit (moderate complexity),Office visits
+99204,New patient visit (moderate complexity),Office visits
+99232,Hospital follow-up visit (moderate),Hospital and emergency visits
+99285,Emergency visit (highest level),Hospital and emergency visits
+92014,Full eye exam (established patient),Eye care
+97110,Physical therapy exercise,Therapy
+20610,Large joint injection or drainage,Minor procedures
+93306,Heart ultrasound,Imaging
+71046,Chest X-ray (2 views),Imaging

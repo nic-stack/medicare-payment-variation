@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: cms
+    description: CMS Medicare Physician & Other Practitioners, 2024 (run scripts/download_cms.sh first)
+    tables:
+      - name: prov_svc
+        config: {meta: {external_location: "read_csv('data/raw/prov_svc_2024.csv', all_varchar=true, header=true)"}}
+      - name: geo
+        config: {meta: {external_location: "read_csv('data/raw/geo_2024.csv', all_varchar=true, header=true)"}}
+      - name: psps
+        config: {meta: {external_location: "read_csv('data/raw/psps_2024_imaging.csv', all_varchar=true, header=true)"}}

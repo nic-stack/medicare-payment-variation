@@ -1,0 +1,766 @@
+state_name,region,procedure_name,place_of_service,services,avg_payment,avg_standardized,gap_actual,gap_standardized
+Alabama,South,Chest X-ray (2 views),Facility,48200,7.02572,7.32947,-0.0581903,-0.00634344
+Alaska,West,Chest X-ray (2 views),Facility,7285,9.30068,7.18281,0.246773,-0.0262266
+Arizona,West,Chest X-ray (2 views),Facility,40606,7.25989,7.30929,-0.026799,-0.00907914
+Arkansas,South,Chest X-ray (2 views),Facility,32631,6.99863,7.42035,-0.0618208,0.00597731
+California,West,Chest X-ray (2 views),Facility,258741,7.89886,7.34655,0.0588566,-0.00402788
+Colorado,West,Chest X-ray (2 views),Facility,50599,7.57943,7.33516,0.0160363,-0.00557175
+Connecticut,Northeast,Chest X-ray (2 views),Facility,45420,7.81179,7.44513,0.0471837,0.00933674
+Delaware,South,Chest X-ray (2 views),Facility,15762,7.85631,7.76162,0.0531523,0.0522434
+District of Columbia,South,Chest X-ray (2 views),Facility,9321,8.05425,7.52262,0.0796856,0.0198414
+Florida,South,Chest X-ray (2 views),Facility,151015,7.55198,7.45834,0.012356,0.011127
+Georgia,South,Chest X-ray (2 views),Facility,80024,7.31178,7.34073,-0.0198436,-0.00481724
+Hawaii,West,Chest X-ray (2 views),Facility,11920,7.50887,7.34407,0.00657657,-0.00436427
+Idaho,West,Chest X-ray (2 views),Facility,18220,7.04447,7.2143,-0.0556766,-0.0219577
+Illinois,Midwest,Chest X-ray (2 views),Facility,177492,7.49248,7.36596,0.00437986,-0.00139668
+Indiana,Midwest,Chest X-ray (2 views),Facility,69296,7.13481,7.36888,-0.043566,-0.00100088
+Iowa,Midwest,Chest X-ray (2 views),Facility,52660,7.19544,7.39524,-0.035439,0.00257229
+Kansas,Midwest,Chest X-ray (2 views),Facility,37859,7.08069,7.43177,-0.0508209,0.00752577
+Kentucky,South,Chest X-ray (2 views),Facility,33659,7.21117,7.39454,-0.03333,0.00247816
+Louisiana,South,Chest X-ray (2 views),Facility,57198,7.12044,7.33378,-0.0454921,-0.00575866
+Maine,Northeast,Chest X-ray (2 views),Facility,23548,7.17733,7.10066,-0.0378658,-0.0373627
+Maryland,South,Chest X-ray (2 views),Facility,103551,7.72194,7.51284,0.0351397,0.0185164
+Massachusetts,Northeast,Chest X-ray (2 views),Facility,171068,7.76016,7.37273,0.0402627,-0.00047846
+Michigan,Midwest,Chest X-ray (2 views),Facility,132919,7.37606,7.36344,-0.0112268,-0.00173869
+Minnesota,Midwest,Chest X-ray (2 views),Facility,122105,7.3906,7.34272,-0.00927781,-0.00454712
+Mississippi,South,Chest X-ray (2 views),Facility,36557,7.17397,7.39152,-0.0383161,0.00206922
+Missouri,Midwest,Chest X-ray (2 views),Facility,99612,7.35895,7.50177,-0.01352,0.0170148
+Montana,West,Chest X-ray (2 views),Facility,12540,7.2376,7.26824,-0.0297877,-0.0146447
+Nebraska,Midwest,Chest X-ray (2 views),Facility,34630,7.15812,7.48753,-0.0404417,0.0150847
+Nevada,West,Chest X-ray (2 views),Facility,17618,7.3671,7.44832,-0.0124269,0.00976902
+New Hampshire,Northeast,Chest X-ray (2 views),Facility,31210,7.34554,7.26087,-0.0153178,-0.0156443
+New Jersey,Northeast,Chest X-ray (2 views),Facility,97900,8.03518,7.47234,0.0771295,0.0130252
+New Mexico,West,Chest X-ray (2 views),Facility,13807,7.27917,7.27249,-0.024214,-0.014068
+New York,Northeast,Chest X-ray (2 views),Facility,185882,7.95628,7.38699,0.0665532,0.00145463
+North Carolina,South,Chest X-ray (2 views),Facility,126229,7.21481,7.39654,-0.0328426,0.00274953
+North Dakota,Midwest,Chest X-ray (2 views),Facility,10879,6.987,7.11448,-0.0633805,-0.0354896
+Ohio,Midwest,Chest X-ray (2 views),Facility,126844,7.19868,7.2771,-0.0350037,-0.0134428
+Oklahoma,South,Chest X-ray (2 views),Facility,47453,7.1798,7.37524,-0.0375347,-0.000138224
+Oregon,West,Chest X-ray (2 views),Facility,38215,7.25459,7.24282,-0.0275098,-0.0180905
+Pennsylvania,Northeast,Chest X-ray (2 views),Facility,169085,7.49463,7.40248,0.00466766,0.00355391
+Rhode Island,Northeast,Chest X-ray (2 views),Facility,24029,7.56484,7.23865,0.0140796,-0.0186556
+South Carolina,South,Chest X-ray (2 views),Facility,50080,7.14466,7.34661,-0.0422459,-0.0040193
+South Dakota,Midwest,Chest X-ray (2 views),Facility,13849,7.02546,7.15118,-0.0582248,-0.0305139
+Tennessee,South,Chest X-ray (2 views),Facility,70793,7.02669,7.34377,-0.0580599,-0.00440454
+Texas,South,Chest X-ray (2 views),Facility,201459,7.40864,7.47366,-0.00685823,0.013204
+Utah,West,Chest X-ray (2 views),Facility,16012,7.17054,7.35872,-0.0387766,-0.00237841
+Vermont,Northeast,Chest X-ray (2 views),Facility,12180,6.99742,7.11647,-0.0619838,-0.0352197
+Virginia,South,Chest X-ray (2 views),Facility,97057,7.41914,7.42057,-0.00545153,0.00600691
+Washington,West,Chest X-ray (2 views),Facility,69823,7.50944,7.29786,0.00665338,-0.0106295
+West Virginia,South,Chest X-ray (2 views),Facility,29897,6.85526,7.0543,-0.081041,-0.0436485
+Wisconsin,Midwest,Chest X-ray (2 views),Facility,69015,7.12877,7.29321,-0.0443763,-0.0112597
+Wyoming,West,Chest X-ray (2 views),Facility,5057,7.02276,7.11611,-0.0585862,-0.0352682
+Alabama,South,Chest X-ray (2 views),Non-facility (office and other),74519,17.0407,19.6636,0.0546701,0.219057
+Alaska,West,Chest X-ray (2 views),Non-facility (office and other),6885,17.209,14.9568,0.0650869,-0.0727406
+Arizona,West,Chest X-ray (2 views),Non-facility (office and other),63823,19.1519,19.6533,0.185335,0.218419
+Arkansas,South,Chest X-ray (2 views),Non-facility (office and other),67221,12.7322,14.7466,-0.211985,-0.0857718
+California,West,Chest X-ray (2 views),Non-facility (office and other),278798,21.2877,18.6853,0.317524,0.158412
+Colorado,West,Chest X-ray (2 views),Non-facility (office and other),29626,17.111,16.4387,0.0590223,0.019128
+Connecticut,Northeast,Chest X-ray (2 views),Non-facility (office and other),26353,15.9354,14.7411,-0.0137356,-0.0861114
+Delaware,South,Chest X-ray (2 views),Non-facility (office and other),11917,14.3097,14.0375,-0.114352,-0.129736
+District of Columbia,South,Chest X-ray (2 views),Non-facility (office and other),5201,20.7269,18.584,0.282816,0.152129
+Florida,South,Chest X-ray (2 views),Non-facility (office and other),222934,18.9672,19.2316,0.173905,0.192278
+Georgia,South,Chest X-ray (2 views),Non-facility (office and other),101901,15.5385,16.4451,-0.0382978,0.0195256
+Hawaii,West,Chest X-ray (2 views),Non-facility (office and other),9945,14.5016,13.8423,-0.102477,-0.141837
+Idaho,West,Chest X-ray (2 views),Non-facility (office and other),10092,12.1427,12.8033,-0.248469,-0.20625
+Illinois,Midwest,Chest X-ray (2 views),Non-facility (office and other),125912,13.8104,13.6804,-0.145254,-0.151874
+Indiana,Midwest,Chest X-ray (2 views),Non-facility (office and other),39461,13.283,14.0874,-0.177898,-0.126639
+Iowa,Midwest,Chest X-ray (2 views),Non-facility (office and other),36920,13.6963,14.8648,-0.152316,-0.0784422
+Kansas,Midwest,Chest X-ray (2 views),Non-facility (office and other),41674,14.6111,15.9384,-0.0957,-0.0118883
+Kentucky,South,Chest X-ray (2 views),Non-facility (office and other),34273,14.1852,15.2864,-0.122055,-0.0523094
+Louisiana,South,Chest X-ray (2 views),Non-facility (office and other),39587,15.3784,17.2006,-0.0482064,0.0663667
+Maine,Northeast,Chest X-ray (2 views),Non-facility (office and other),7729,10.5034,10.4711,-0.349927,-0.350837
+Maryland,South,Chest X-ray (2 views),Non-facility (office and other),221779,15.2353,14.8673,-0.0570659,-0.0782883
+Massachusetts,Northeast,Chest X-ray (2 views),Non-facility (office and other),77625,14.738,13.5347,-0.0878424,-0.160907
+Michigan,Midwest,Chest X-ray (2 views),Non-facility (office and other),58541,15.6559,16.0482,-0.0310357,-0.00507667
+Minnesota,Midwest,Chest X-ray (2 views),Non-facility (office and other),72230,15.8362,15.4724,-0.019873,-0.040777
+Mississippi,South,Chest X-ray (2 views),Non-facility (office and other),56827,14.0348,16.1363,-0.131368,0.000384161
+Missouri,Midwest,Chest X-ray (2 views),Non-facility (office and other),79568,12.7114,13.537,-0.213274,-0.160761
+Montana,West,Chest X-ray (2 views),Non-facility (office and other),5851,13.3119,12.8348,-0.17611,-0.204296
+Nebraska,Midwest,Chest X-ray (2 views),Non-facility (office and other),30334,14.3223,15.3912,-0.113571,-0.0458129
+Nevada,West,Chest X-ray (2 views),Non-facility (office and other),23672,17.6269,17.7038,0.0909517,0.097558
+New Hampshire,Northeast,Chest X-ray (2 views),Non-facility (office and other),13112,14.1409,13.6442,-0.124803,-0.154118
+New Jersey,Northeast,Chest X-ray (2 views),Non-facility (office and other),82887,21.6898,19.3853,0.342409,0.20181
+New Mexico,West,Chest X-ray (2 views),Non-facility (office and other),8452,15.3903,16.4796,-0.0474728,0.0216632
+New York,Northeast,Chest X-ray (2 views),Non-facility (office and other),196514,19.8814,17.53,0.230488,0.0867833
+North Carolina,South,Chest X-ray (2 views),Non-facility (office and other),132223,13.8001,14.5578,-0.145891,-0.0974776
+North Dakota,Midwest,Chest X-ray (2 views),Non-facility (office and other),7614,11.6193,11.5291,-0.280868,-0.285244
+Ohio,Midwest,Chest X-ray (2 views),Non-facility (office and other),105638,11.8888,12.2484,-0.264185,-0.240653
+Oklahoma,South,Chest X-ray (2 views),Non-facility (office and other),47639,14.2543,15.8309,-0.117782,-0.0185526
+Oregon,West,Chest X-ray (2 views),Non-facility (office and other),21164,14.913,14.6483,-0.0770115,-0.0918673
+Pennsylvania,Northeast,Chest X-ray (2 views),Non-facility (office and other),104522,13.4933,13.5946,-0.164884,-0.15719
+Rhode Island,Northeast,Chest X-ray (2 views),Non-facility (office and other),13495,18.0871,17.2631,0.119438,0.0702373
+South Carolina,South,Chest X-ray (2 views),Non-facility (office and other),60504,14.4298,15.5166,-0.106917,-0.0380371
+South Dakota,Midwest,Chest X-ray (2 views),Non-facility (office and other),13987,11.6954,11.5573,-0.276154,-0.283498
+Tennessee,South,Chest X-ray (2 views),Non-facility (office and other),119781,15.2635,16.9127,-0.0553182,0.048518
+Texas,South,Chest X-ray (2 views),Non-facility (office and other),216444,16.8479,17.359,0.0427424,0.076182
+Utah,West,Chest X-ray (2 views),Non-facility (office and other),16846,14.0413,14.8517,-0.130965,-0.0792581
+Vermont,Northeast,Chest X-ray (2 views),Non-facility (office and other),2539,13.1446,13.2007,-0.186464,-0.181613
+Virginia,South,Chest X-ray (2 views),Non-facility (office and other),88009,16.0948,16.034,-0.0038712,-0.00595712
+Washington,West,Chest X-ray (2 views),Non-facility (office and other),64445,14.1175,13.4816,-0.126251,-0.164199
+West Virginia,South,Chest X-ray (2 views),Non-facility (office and other),11682,11.9778,12.7151,-0.258679,-0.21172
+Wisconsin,Midwest,Chest X-ray (2 views),Non-facility (office and other),51959,13.7614,14.4888,-0.148286,-0.101754
+Wyoming,West,Chest X-ray (2 views),Non-facility (office and other),5150,15.82,15.9404,-0.0208795,-0.0117644
+Alabama,South,Emergency visit (highest level),Facility,110200,121.981,128.206,-0.0669498,-0.000567631
+Alaska,West,Emergency visit (highest level),Facility,22438,170.187,127.038,0.301782,-0.00967295
+Arizona,West,Emergency visit (highest level),Facility,174039,127.256,127.763,-0.0265994,-0.00402652
+Arkansas,South,Emergency visit (highest level),Facility,95327,122.476,129.278,-0.0631657,0.00778384
+California,West,Emergency visit (highest level),Facility,857288,134.292,127.801,0.0272216,-0.00372689
+Colorado,West,Emergency visit (highest level),Facility,114387,129.073,127.206,-0.0127032,-0.00836301
+Connecticut,Northeast,Emergency visit (highest level),Facility,102284,135.834,128.868,0.0390123,0.00459247
+Delaware,South,Emergency visit (highest level),Facility,46063,130.827,128.876,0.00071151,0.00465071
+District of Columbia,South,Emergency visit (highest level),Facility,29592,139.328,129.3,0.0657376,0.00795581
+Florida,South,Emergency visit (highest level),Facility,672607,135.561,128.692,0.0369288,0.00321531
+Georgia,South,Emergency visit (highest level),Facility,237075,129.956,128.807,-0.00594617,0.00411583
+Hawaii,West,Emergency visit (highest level),Facility,25440,124.642,126.922,-0.0465988,-0.0105793
+Idaho,West,Emergency visit (highest level),Facility,29404,118.819,124.105,-0.0911357,-0.0325439
+Illinois,Midwest,Emergency visit (highest level),Facility,438113,135.505,128.907,0.0364959,0.00489657
+Indiana,Midwest,Emergency visit (highest level),Facility,200458,124.109,128.254,-0.0506738,-0.000200369
+Iowa,Midwest,Emergency visit (highest level),Facility,71597,118.86,125.183,-0.0908204,-0.0241405
+Kansas,Midwest,Emergency visit (highest level),Facility,82855,121.191,125.923,-0.0729925,-0.0183661
+Kentucky,South,Emergency visit (highest level),Facility,146401,125.897,127.267,-0.0369976,-0.00789034
+Louisiana,South,Emergency visit (highest level),Facility,145057,127.155,128.094,-0.0273731,-0.001448
+Maine,Northeast,Emergency visit (highest level),Facility,36072,128.373,127.201,-0.0180572,-0.00840378
+Maryland,South,Emergency visit (highest level),Facility,188092,134.447,127.041,0.0284028,-0.0096561
+Massachusetts,Northeast,Emergency visit (highest level),Facility,283850,133.156,129.16,0.0185317,0.00686636
+Michigan,Midwest,Emergency visit (highest level),Facility,374366,133.579,129.813,0.0217663,0.0119574
+Minnesota,Midwest,Emergency visit (highest level),Facility,130301,124.094,127.677,-0.0507873,-0.00469549
+Mississippi,South,Emergency visit (highest level),Facility,103590,126.381,129.761,-0.033292,0.0115547
+Missouri,Midwest,Emergency visit (highest level),Facility,170178,127.591,128.301,-0.024037,0.000170249
+Montana,West,Emergency visit (highest level),Facility,28606,127.785,126.178,-0.022556,-0.0163836
+Nebraska,Midwest,Emergency visit (highest level),Facility,32569,118.937,125.929,-0.0902306,-0.0183211
+Nevada,West,Emergency visit (highest level),Facility,76181,128.571,128.081,-0.0165385,-0.00154615
+New Hampshire,Northeast,Emergency visit (highest level),Facility,44715,125.61,124.434,-0.039194,-0.0299757
+New Jersey,Northeast,Emergency visit (highest level),Facility,280913,139.425,129.983,0.0664781,0.0132852
+New Mexico,West,Emergency visit (highest level),Facility,45592,127.089,125.691,-0.0278741,-0.0201796
+New York,Northeast,Emergency visit (highest level),Facility,567592,141.311,129.77,0.0809104,0.0116234
+North Carolina,South,Emergency visit (highest level),Facility,297322,123.141,126.242,-0.0580742,-0.0158813
+North Dakota,Midwest,Emergency visit (highest level),Facility,20548,123.902,128.076,-0.0522563,-0.00158831
+Ohio,Midwest,Emergency visit (highest level),Facility,397977,128.195,129.05,-0.0194146,0.00601151
+Oklahoma,South,Emergency visit (highest level),Facility,134117,124.57,128.176,-0.0471443,-0.000806679
+Oregon,West,Emergency visit (highest level),Facility,77593,126.805,126.345,-0.0300501,-0.0150793
+Pennsylvania,Northeast,Emergency visit (highest level),Facility,500242,130.402,128.758,-0.00253372,0.00373237
+Rhode Island,Northeast,Emergency visit (highest level),Facility,46264,132.657,129.718,0.0147147,0.0112147
+South Carolina,South,Emergency visit (highest level),Facility,181713,126.439,129.351,-0.0328511,0.00835849
+South Dakota,Midwest,Emergency visit (highest level),Facility,21685,120.598,126.175,-0.0775315,-0.0164066
+Tennessee,South,Emergency visit (highest level),Facility,198137,122.756,127.864,-0.0610202,-0.00323753
+Texas,South,Emergency visit (highest level),Facility,575422,129.374,128.004,-0.0104017,-0.00214828
+Utah,West,Emergency visit (highest level),Facility,48880,125.67,125.91,-0.0387313,-0.0184679
+Vermont,Northeast,Emergency visit (highest level),Facility,17332,122.385,126.416,-0.0638574,-0.0145279
+Virginia,South,Emergency visit (highest level),Facility,255156,128.336,127.769,-0.0183431,-0.00397838
+Washington,West,Emergency visit (highest level),Facility,135271,130.515,127.513,-0.0016708,-0.00597596
+West Virginia,South,Emergency visit (highest level),Facility,46441,128.134,126.657,-0.019882,-0.0126426
+Wisconsin,Midwest,Emergency visit (highest level),Facility,132011,120.783,126.467,-0.0761109,-0.0141258
+Wyoming,West,Emergency visit (highest level),Facility,13225,122.679,124.995,-0.0616128,-0.025605
+Alabama,South,Established patient visit (low complexity),Facility,47326,40.3648,43.5227,-0.0816852,-0.00981785
+Alaska,West,Established patient visit (low complexity),Facility,23087,57.4582,43.5668,0.307197,-0.00881452
+Arizona,West,Established patient visit (low complexity),Facility,62821,44.0018,44.7664,0.00105958,0.018477
+Arkansas,South,Established patient visit (low complexity),Facility,64746,41.1739,44.0103,-0.0632781,0.00127371
+California,West,Established patient visit (low complexity),Facility,291977,48.5577,45.5799,0.104707,0.0369839
+Colorado,West,Established patient visit (low complexity),Facility,41882,44.2681,44.2092,0.00711758,0.00579914
+Connecticut,Northeast,Established patient visit (low complexity),Facility,39858,47.0216,44.5743,0.0697595,0.0141053
+Delaware,South,Established patient visit (low complexity),Facility,17071,43.8701,44.0122,-0.00193881,0.0013179
+District of Columbia,South,Established patient visit (low complexity),Facility,11686,50.2961,44.8684,0.144257,0.0207982
+Florida,South,Established patient visit (low complexity),Facility,162790,46.5538,45.1296,0.0591174,0.0267392
+Georgia,South,Established patient visit (low complexity),Facility,81589,43.4095,44.2037,-0.0124155,0.00567398
+Hawaii,West,Established patient visit (low complexity),Facility,17866,44.0755,44.2173,0.00273628,0.00598515
+Idaho,West,Established patient visit (low complexity),Facility,62489,40.1229,42.514,-0.0871891,-0.0327672
+Illinois,Midwest,Established patient visit (low complexity),Facility,196883,46.339,44.5812,0.0542306,0.0142639
+Indiana,Midwest,Established patient visit (low complexity),Facility,95707,41.5339,43.9618,-0.0550866,0.000170785
+Iowa,Midwest,Established patient visit (low complexity),Facility,96041,41.4418,44.0688,-0.0571822,0.00260634
+Kansas,Midwest,Established patient visit (low complexity),Facility,61848,41.9445,44.5262,-0.0457465,0.0130128
+Kentucky,South,Established patient visit (low complexity),Facility,88548,41.3736,43.2484,-0.0587352,-0.0160592
+Louisiana,South,Established patient visit (low complexity),Facility,78978,43.7164,45.1152,-0.00543544,0.0264124
+Maine,Northeast,Established patient visit (low complexity),Facility,34600,41.4639,41.885,-0.0566787,-0.0470781
+Maryland,South,Established patient visit (low complexity),Facility,65738,47.0842,45.3854,0.0711849,0.0325602
+Massachusetts,Northeast,Established patient visit (low complexity),Facility,228014,46.2711,43.9133,0.052686,-0.000931427
+Michigan,Midwest,Established patient visit (low complexity),Facility,147551,43.5726,43.4,-0.00870515,-0.0126094
+Minnesota,Midwest,Established patient visit (low complexity),Facility,98846,41.3483,42.258,-0.0593093,-0.0385922
+Mississippi,South,Established patient visit (low complexity),Facility,59308,40.7309,42.6173,-0.0733556,-0.0304182
+Missouri,Midwest,Established patient visit (low complexity),Facility,134988,42.72,44.2428,-0.0281029,0.00656413
+Montana,West,Established patient visit (low complexity),Facility,54216,42.3117,42.6762,-0.0373929,-0.0290769
+Nebraska,Midwest,Established patient visit (low complexity),Facility,46055,41.3002,44.2423,-0.0604031,0.00655273
+Nevada,West,Established patient visit (low complexity),Facility,12333,44.3294,45.1453,0.00851182,0.0270967
+New Hampshire,Northeast,Established patient visit (low complexity),Facility,54557,42.8237,42.6986,-0.0257441,-0.0285674
+New Jersey,Northeast,Established patient visit (low complexity),Facility,60663,49.319,46.1026,0.122027,0.0488767
+New Mexico,West,Established patient visit (low complexity),Facility,39764,42.9887,43.1989,-0.0219903,-0.017186
+New York,Northeast,Established patient visit (low complexity),Facility,232949,47.5239,44.7905,0.0811877,0.0190256
+North Carolina,South,Established patient visit (low complexity),Facility,110673,42.1885,43.663,-0.0401944,-0.00662553
+North Dakota,Midwest,Established patient visit (low complexity),Facility,59286,40.6279,41.9953,-0.0756994,-0.0445684
+Ohio,Midwest,Established patient visit (low complexity),Facility,250197,42.2036,43.3749,-0.0398521,-0.0131801
+Oklahoma,South,Established patient visit (low complexity),Facility,68696,42.6312,44.575,-0.0301227,0.0141216
+Oregon,West,Established patient visit (low complexity),Facility,40317,44.0378,43.3602,0.00187713,-0.013515
+Pennsylvania,Northeast,Established patient visit (low complexity),Facility,197384,44.3456,44.3831,0.0088806,0.00975675
+Rhode Island,Northeast,Established patient visit (low complexity),Facility,11231,45.8924,44.9032,0.0440702,0.0215895
+South Carolina,South,Established patient visit (low complexity),Facility,62776,42.8782,44.365,-0.0245041,0.00934531
+South Dakota,Midwest,Established patient visit (low complexity),Facility,61441,40.2738,41.9572,-0.0837549,-0.0454347
+Tennessee,South,Established patient visit (low complexity),Facility,61215,41.3276,43.3068,-0.0597802,-0.0147307
+Texas,South,Established patient visit (low complexity),Facility,237389,43.6156,43.9841,-0.00772888,0.000679541
+Utah,West,Established patient visit (low complexity),Facility,21846,44.5993,45.0299,0.0146511,0.0244716
+Vermont,Northeast,Established patient visit (low complexity),Facility,40803,40.7562,42.1309,-0.0727807,-0.0414843
+Virginia,South,Established patient visit (low complexity),Facility,123928,43.0593,43.4199,-0.0203846,-0.0121568
+Washington,West,Established patient visit (low complexity),Facility,106122,44.7753,43.3662,0.0186564,-0.0133792
+West Virginia,South,Established patient visit (low complexity),Facility,75513,41.8968,42.1288,-0.0468313,-0.0415305
+Wisconsin,Midwest,Established patient visit (low complexity),Facility,154658,41.1474,43.0616,-0.0638792,-0.0203097
+Wyoming,West,Established patient visit (low complexity),Facility,5685,40.1407,40.8843,-0.0867834,-0.069845
+Alabama,South,Established patient visit (low complexity),Non-facility (office and other),819975,53.313,59.7039,-0.101395,0.00548305
+Alaska,West,Established patient visit (low complexity),Non-facility (office and other),147880,70.4269,57.4212,0.187065,-0.0329615
+Arizona,West,Established patient visit (low complexity),Non-facility (office and other),1.58778e+06,57.9177,59.1284,-0.0237805,-0.00421051
+Arkansas,South,Established patient visit (low complexity),Non-facility (office and other),718966,51.2094,58.2861,-0.136851,-0.0183953
+California,West,Established patient visit (low complexity),Non-facility (office and other),6.65662e+06,66.6563,61.7335,0.12351,0.0396631
+Colorado,West,Established patient visit (low complexity),Non-facility (office and other),811770,57.4278,58.0563,-0.0320392,-0.0222654
+Connecticut,Northeast,Established patient visit (low complexity),Non-facility (office and other),761228,63.5786,59.7302,0.0716341,0.0059256
+Delaware,South,Established patient visit (low complexity),Non-facility (office and other),394997,58.7051,59.7139,-0.0105087,0.00565085
+District of Columbia,South,Established patient visit (low complexity),Non-facility (office and other),134293,67.3836,61.4715,0.135768,0.0352516
+Florida,South,Established patient visit (low complexity),Non-facility (office and other),5.74054e+06,61.2038,60.8702,0.0316062,0.0251237
+Georgia,South,Established patient visit (low complexity),Non-facility (office and other),2.03517e+06,56.8119,59.1938,-0.0424205,-0.00310795
+Hawaii,West,Established patient visit (low complexity),Non-facility (office and other),195998,59.3089,59.2652,-0.000332149,-0.00190624
+Idaho,West,Established patient visit (low complexity),Non-facility (office and other),268264,49.3845,53.6856,-0.16761,-0.095873
+Illinois,Midwest,Established patient visit (low complexity),Non-facility (office and other),2.29472e+06,59.8614,59.0766,0.00898079,-0.00508176
+Indiana,Midwest,Established patient visit (low complexity),Non-facility (office and other),1.38318e+06,54.1517,58.2953,-0.0872577,-0.0182399
+Iowa,Midwest,Established patient visit (low complexity),Non-facility (office and other),612960,52.9104,57.1062,-0.10818,-0.0382658
+Kansas,Midwest,Established patient visit (low complexity),Non-facility (office and other),640559,53.094,58.0659,-0.105085,-0.0221034
+Kentucky,South,Established patient visit (low complexity),Non-facility (office and other),958044,53.2237,57.785,-0.102899,-0.026834
+Louisiana,South,Established patient visit (low complexity),Non-facility (office and other),760577,54.8363,59.323,-0.0757195,-0.00093269
+Maine,Northeast,Established patient visit (low complexity),Non-facility (office and other),169054,50.7632,52.2001,-0.144372,-0.12089
+Maryland,South,Established patient visit (low complexity),Non-facility (office and other),1.82078e+06,61.675,60.2628,0.0395492,0.014895
+Massachusetts,Northeast,Established patient visit (low complexity),Non-facility (office and other),1.75356e+06,61.469,58.7586,0.0360772,-0.0104373
+Michigan,Midwest,Established patient visit (low complexity),Non-facility (office and other),1.52994e+06,56.6218,58.6303,-0.0456242,-0.0125979
+Minnesota,Midwest,Established patient visit (low complexity),Non-facility (office and other),600607,56.0193,56.9507,-0.0557802,-0.0408846
+Mississippi,South,Established patient visit (low complexity),Non-facility (office and other),691840,52.2125,57.9382,-0.119944,-0.0242535
+Missouri,Midwest,Established patient visit (low complexity),Non-facility (office and other),986918,54.0528,57.7329,-0.0889246,-0.027711
+Montana,West,Established patient visit (low complexity),Non-facility (office and other),185659,54.0615,54.9213,-0.0887781,-0.0750613
+Nebraska,Midwest,Established patient visit (low complexity),Non-facility (office and other),435581,52.1293,57.5161,-0.121346,-0.0313619
+Nevada,West,Established patient visit (low complexity),Non-facility (office and other),582350,58.0891,59.3881,-0.0208929,0.000163547
+New Hampshire,Northeast,Established patient visit (low complexity),Non-facility (office and other),322223,55.3019,54.9699,-0.0678707,-0.0742435
+New Jersey,Northeast,Established patient visit (low complexity),Non-facility (office and other),2.69343e+06,67.0298,62.2703,0.129805,0.0487036
+New Mexico,West,Established patient visit (low complexity),Non-facility (office and other),299655,53.9078,56.7894,-0.0913687,-0.0436007
+New York,Northeast,Established patient visit (low complexity),Non-facility (office and other),5.20211e+06,68.6013,61.9287,0.156293,0.0429511
+North Carolina,South,Established patient visit (low complexity),Non-facility (office and other),1.92231e+06,54.2932,57.394,-0.0848734,-0.0334184
+North Dakota,Midwest,Established patient visit (low complexity),Non-facility (office and other),119214,50.0116,51.9681,-0.157041,-0.124797
+Ohio,Midwest,Established patient visit (low complexity),Non-facility (office and other),2.22361e+06,52.5876,56.3934,-0.113621,-0.0502707
+Oklahoma,South,Established patient visit (low complexity),Non-facility (office and other),801534,52.8708,58.0393,-0.108848,-0.022551
+Oregon,West,Established patient visit (low complexity),Non-facility (office and other),534072,56.0696,57.128,-0.0549317,-0.0378989
+Pennsylvania,Northeast,Established patient visit (low complexity),Non-facility (office and other),2.7967e+06,57.8636,59.0413,-0.0246934,-0.00567669
+Rhode Island,Northeast,Established patient visit (low complexity),Non-facility (office and other),228823,58.4963,58.7059,-0.0140287,-0.0113247
+South Carolina,South,Established patient visit (low complexity),Non-facility (office and other),1.40879e+06,56.0359,59.26,-0.0555003,-0.00199305
+South Dakota,Midwest,Established patient visit (low complexity),Non-facility (office and other),164409,52.2466,54.4088,-0.11937,-0.0836926
+Tennessee,South,Established patient visit (low complexity),Non-facility (office and other),1.52087e+06,53.3011,58.2981,-0.101596,-0.0181937
+Texas,South,Established patient visit (low complexity),Non-facility (office and other),4.08034e+06,57.8516,59.571,-0.0248947,0.00324408
+Utah,West,Established patient visit (low complexity),Non-facility (office and other),399986,55.1497,57.8288,-0.070436,-0.0260965
+Vermont,Northeast,Established patient visit (low complexity),Non-facility (office and other),90979,50.3201,52.2493,-0.151841,-0.120061
+Virginia,South,Established patient visit (low complexity),Non-facility (office and other),1.98423e+06,58.3745,58.6071,-0.0160818,-0.012989
+Washington,West,Established patient visit (low complexity),Non-facility (office and other),963414,58.4135,56.9281,-0.0154244,-0.0412657
+West Virginia,South,Established patient visit (low complexity),Non-facility (office and other),328568,51.2219,55.1933,-0.136641,-0.0704812
+Wisconsin,Midwest,Established patient visit (low complexity),Non-facility (office and other),713032,52.6098,55.8665,-0.113247,-0.0591432
+Wyoming,West,Established patient visit (low complexity),Non-facility (office and other),147517,55.1506,56.2927,-0.0704221,-0.0519664
+Alabama,South,Established patient visit (moderate complexity),Facility,103634,60.9814,65.4542,-0.0655822,-0.00187249
+Alaska,West,Established patient visit (moderate complexity),Facility,23913,84.2992,63.7773,0.291717,-0.0274435
+Arizona,West,Established patient visit (moderate complexity),Facility,92991,65.1151,66.1723,-0.00224175,0.00907879
+Arkansas,South,Established patient visit (moderate complexity),Facility,133950,60.8944,65.6705,-0.0669148,0.0014262
+California,West,Established patient visit (moderate complexity),Facility,598132,71.4362,67.6201,0.094616,0.0311564
+Colorado,West,Established patient visit (moderate complexity),Facility,91674,65.1522,65.6386,-0.00167298,0.000940854
+Connecticut,Northeast,Established patient visit (moderate complexity),Facility,71338,70.0043,66.812,0.072676,0.018833
+Delaware,South,Established patient visit (moderate complexity),Facility,34492,65.6036,65.9514,0.00524404,0.00571011
+District of Columbia,South,Established patient visit (moderate complexity),Facility,25589,75.735,67.5433,0.160487,0.0299848
+Florida,South,Established patient visit (moderate complexity),Facility,329855,68.2947,67.0258,0.0464789,0.0220938
+Georgia,South,Established patient visit (moderate complexity),Facility,110651,65.3756,66.3706,0.00175015,0.0121026
+Hawaii,West,Established patient visit (moderate complexity),Facility,26355,62.6263,66.0103,-0.0403778,0.00660861
+Idaho,West,Established patient visit (moderate complexity),Facility,99318,60.6126,63.9508,-0.0712326,-0.0247979
+Illinois,Midwest,Established patient visit (moderate complexity),Facility,382267,68.8722,66.244,0.0553286,0.0101717
+Indiana,Midwest,Established patient visit (moderate complexity),Facility,166309,62.4953,65.8796,-0.0423847,0.00461577
+Iowa,Midwest,Established patient visit (moderate complexity),Facility,189506,61.0953,64.852,-0.0638372,-0.0110547
+Kansas,Midwest,Established patient visit (moderate complexity),Facility,126316,61.6323,65.9771,-0.0556088,0.00610178
+Kentucky,South,Established patient visit (moderate complexity),Facility,134650,63.3187,65.5258,-0.0297676,-0.00077936
+Louisiana,South,Established patient visit (moderate complexity),Facility,166328,63.8193,66.1553,-0.0220973,0.0088202
+Maine,Northeast,Established patient visit (moderate complexity),Facility,68328,61.247,63.0806,-0.0615128,-0.0380679
+Maryland,South,Established patient visit (moderate complexity),Facility,127895,68.085,67.0446,0.0432656,0.0223803
+Massachusetts,Northeast,Established patient visit (moderate complexity),Facility,506922,68.6741,65.4319,0.0522932,-0.00221188
+Michigan,Midwest,Established patient visit (moderate complexity),Facility,265450,65.0428,65.5355,-0.00334888,-0.000632712
+Minnesota,Midwest,Established patient visit (moderate complexity),Facility,159262,62.3231,63.7256,-0.0450235,-0.0282322
+Mississippi,South,Established patient visit (moderate complexity),Facility,115699,62.7296,65.2006,-0.0387952,-0.00573963
+Missouri,Midwest,Established patient visit (moderate complexity),Facility,267069,63.4044,65.7382,-0.0284551,0.00245833
+Montana,West,Established patient visit (moderate complexity),Facility,108005,62.375,64.0648,-0.0442273,-0.0230586
+Nebraska,Midwest,Established patient visit (moderate complexity),Facility,87746,61.7731,66.7169,-0.0534515,0.0173831
+Nevada,West,Established patient visit (moderate complexity),Facility,29164,63.8499,65.0804,-0.0216285,-0.00757143
+New Hampshire,Northeast,Established patient visit (moderate complexity),Facility,104517,63.9304,63.7063,-0.0203946,-0.0285265
+New Jersey,Northeast,Established patient visit (moderate complexity),Facility,85224,72.5869,68.0062,0.112249,0.0370448
+New Mexico,West,Established patient visit (moderate complexity),Facility,78483,62.783,63.9509,-0.0379761,-0.0247954
+New York,Northeast,Established patient visit (moderate complexity),Facility,368056,69.987,66.3855,0.0724104,0.0123292
+North Carolina,South,Established patient visit (moderate complexity),Facility,197451,62.6262,65.1653,-0.0403794,-0.0062767
+North Dakota,Midwest,Established patient visit (moderate complexity),Facility,92478,60.4527,63.4919,-0.0736834,-0.031796
+Ohio,Midwest,Established patient visit (moderate complexity),Facility,417612,62.0151,64.7589,-0.0497421,-0.0124752
+Oklahoma,South,Established patient visit (moderate complexity),Facility,152106,62.8135,66.5617,-0.0375086,0.015016
+Oregon,West,Established patient visit (moderate complexity),Facility,90241,64.488,64.4212,-0.011851,-0.017625
+Pennsylvania,Northeast,Established patient visit (moderate complexity),Facility,366479,65.973,66.0295,0.0109048,0.00690052
+Rhode Island,Northeast,Established patient visit (moderate complexity),Facility,21632,68.0072,66.6808,0.0420742,0.0168336
+South Carolina,South,Established patient visit (moderate complexity),Facility,108732,63.8926,66.1271,-0.0209743,0.00838888
+South Dakota,Midwest,Established patient visit (moderate complexity),Facility,107949,61.0364,63.4324,-0.06474,-0.0327033
+Tennessee,South,Established patient visit (moderate complexity),Facility,129681,61.5133,64.8448,-0.0574324,-0.0111652
+Texas,South,Established patient visit (moderate complexity),Facility,426517,64.4203,65.0879,-0.0128877,-0.00745743
+Utah,West,Established patient visit (moderate complexity),Facility,33199,64.7477,65.6754,-0.00787139,0.00150057
+Vermont,Northeast,Established patient visit (moderate complexity),Facility,45780,61.2231,64.1254,-0.0618785,-0.0221356
+Virginia,South,Established patient visit (moderate complexity),Facility,236381,63.4696,64.3242,-0.0274558,-0.0191028
+Washington,West,Established patient visit (moderate complexity),Facility,215735,67.1346,64.8262,0.0287034,-0.0114488
+West Virginia,South,Established patient visit (moderate complexity),Facility,111290,63.4773,63.9901,-0.0273375,-0.0241988
+Wisconsin,Midwest,Established patient visit (moderate complexity),Facility,252949,61.6603,64.457,-0.0551788,-0.0170779
+Wyoming,West,Established patient visit (moderate complexity),Facility,9623,63.4531,63.6374,-0.0277085,-0.0295774
+Alabama,South,Established patient visit (moderate complexity),Non-facility (office and other),1.48871e+06,76.124,85.4624,-0.0910589,0.00711028
+Alaska,West,Established patient visit (moderate complexity),Non-facility (office and other),187637,101.379,81.9833,0.210488,-0.0338878
+Arizona,West,Established patient visit (moderate complexity),Non-facility (office and other),2.6144e+06,83.724,85.8803,-0.000313298,0.0120352
+Arkansas,South,Established patient visit (moderate complexity),Non-facility (office and other),1.04666e+06,71.0459,83.0012,-0.151693,-0.0218927
+California,West,Established patient visit (moderate complexity),Non-facility (office and other),9.53665e+06,94.5555,88.1714,0.129017,0.039034
+Colorado,West,Established patient visit (moderate complexity),Non-facility (office and other),1.17214e+06,79.1985,84.0848,-0.0543489,-0.00912329
+Connecticut,Northeast,Established patient visit (moderate complexity),Non-facility (office and other),979623,91.1655,84.9727,0.0885397,0.00134056
+Delaware,South,Established patient visit (moderate complexity),Non-facility (office and other),551751,82.8951,85.0296,-0.0102109,0.00200999
+District of Columbia,South,Established patient visit (moderate complexity),Non-facility (office and other),209480,96.961,87.9167,0.15774,0.0360328
+Florida,South,Established patient visit (moderate complexity),Non-facility (office and other),9.40161e+06,87.4522,87.4771,0.0442025,0.0308523
+Georgia,South,Established patient visit (moderate complexity),Non-facility (office and other),2.98535e+06,81.5457,84.8817,-0.0263232,0.000267702
+Hawaii,West,Established patient visit (moderate complexity),Non-facility (office and other),266557,81.5511,84.9754,-0.0262588,0.00137167
+Idaho,West,Established patient visit (moderate complexity),Non-facility (office and other),321116,71.3204,77.2654,-0.148416,-0.0894846
+Illinois,Midwest,Established patient visit (moderate complexity),Non-facility (office and other),3.48703e+06,85.6487,84.4508,0.0226681,-0.0048105
+Indiana,Midwest,Established patient visit (moderate complexity),Non-facility (office and other),2.01014e+06,77.2373,83.41,-0.0777667,-0.0170758
+Iowa,Midwest,Established patient visit (moderate complexity),Non-facility (office and other),776974,75.2122,81.4506,-0.101947,-0.040165
+Kansas,Midwest,Established patient visit (moderate complexity),Non-facility (office and other),882528,73.7423,82.5943,-0.119497,-0.0266874
+Kentucky,South,Established patient visit (moderate complexity),Non-facility (office and other),1.27808e+06,75.8068,82.0831,-0.0948469,-0.0327115
+Louisiana,South,Established patient visit (moderate complexity),Non-facility (office and other),1.25456e+06,78.1572,84.5649,-0.0667822,-0.00346595
+Maine,Northeast,Established patient visit (moderate complexity),Non-facility (office and other),223493,67.8253,73.8129,-0.190148,-0.130169
+Maryland,South,Established patient visit (moderate complexity),Non-facility (office and other),2.90549e+06,83.8114,86.1027,0.000730567,0.0146564
+Massachusetts,Northeast,Established patient visit (moderate complexity),Non-facility (office and other),2.48452e+06,87.0256,84.0836,0.0391087,-0.00913719
+Michigan,Midwest,Established patient visit (moderate complexity),Non-facility (office and other),2.0581e+06,78.8111,83.123,-0.0589752,-0.0204577
+Minnesota,Midwest,Established patient visit (moderate complexity),Non-facility (office and other),967283,79.6976,81.3445,-0.04839,-0.0414155
+Mississippi,South,Established patient visit (moderate complexity),Non-facility (office and other),1.12942e+06,74.4046,82.2726,-0.111589,-0.0304787
+Missouri,Midwest,Established patient visit (moderate complexity),Non-facility (office and other),1.4012e+06,75.384,81.9767,-0.0998955,-0.0339652
+Montana,West,Established patient visit (moderate complexity),Non-facility (office and other),225716,73.4996,78.9629,-0.122395,-0.0694815
+Nebraska,Midwest,Established patient visit (moderate complexity),Non-facility (office and other),589606,73.3559,83.5844,-0.124111,-0.0150199
+Nevada,West,Established patient visit (moderate complexity),Non-facility (office and other),830687,83.0701,85.66,-0.00812141,0.00943995
+New Hampshire,Northeast,Established patient visit (moderate complexity),Non-facility (office and other),469671,78.1691,78.4927,-0.0666399,-0.0750221
+New Jersey,Northeast,Established patient visit (moderate complexity),Non-facility (office and other),3.55248e+06,94.1873,88.7682,0.124621,0.0460674
+New Mexico,West,Established patient visit (moderate complexity),Non-facility (office and other),407418,75.6442,80.5716,-0.0967887,-0.0505233
+New York,Northeast,Established patient visit (moderate complexity),Non-facility (office and other),5.91066e+06,96.7897,87.6312,0.155695,0.0326686
+North Carolina,South,Established patient visit (moderate complexity),Non-facility (office and other),3.34969e+06,77.2759,82.0102,-0.0773058,-0.033571
+North Dakota,Midwest,Established patient visit (moderate complexity),Non-facility (office and other),159820,68.4241,73.8191,-0.182998,-0.130097
+Ohio,Midwest,Established patient visit (moderate complexity),Non-facility (office and other),2.95622e+06,72.7121,80.6567,-0.131798,-0.0495206
+Oklahoma,South,Established patient visit (moderate complexity),Non-facility (office and other),1.30635e+06,73.8306,82.7408,-0.118443,-0.0249617
+Oregon,West,Established patient visit (moderate complexity),Non-facility (office and other),801283,77.4936,81.7426,-0.0747057,-0.0367246
+Pennsylvania,Northeast,Established patient visit (moderate complexity),Non-facility (office and other),3.96543e+06,81.8302,84.3245,-0.022926,-0.00629873
+Rhode Island,Northeast,Established patient visit (moderate complexity),Non-facility (office and other),273360,80.13,84.2352,-0.0432264,-0.00735116
+South Carolina,South,Established patient visit (moderate complexity),Non-facility (office and other),2.41057e+06,80.2137,84.8689,-0.0422273,0.000116416
+South Dakota,Midwest,Established patient visit (moderate complexity),Non-facility (office and other),178461,73.2841,77.2227,-0.124969,-0.0899874
+Tennessee,South,Established patient visit (moderate complexity),Non-facility (office and other),2.4452e+06,76.0572,83.4496,-0.091857,-0.0166084
+Texas,South,Established patient visit (moderate complexity),Non-facility (office and other),6.92926e+06,82.9979,85.5652,-0.00898378,0.00832243
+Utah,West,Established patient visit (moderate complexity),Non-facility (office and other),619040,78.6137,82.6348,-0.0613315,-0.0262101
+Vermont,Northeast,Established patient visit (moderate complexity),Non-facility (office and other),114668,72.6133,75.6412,-0.132978,-0.108625
+Virginia,South,Established patient visit (moderate complexity),Non-facility (office and other),3.16828e+06,82.7912,83.1867,-0.0114509,-0.019707
+Washington,West,Established patient visit (moderate complexity),Non-facility (office and other),1.56169e+06,83.7912,81.7339,0.00048895,-0.0368272
+West Virginia,South,Established patient visit (moderate complexity),Non-facility (office and other),332735,72.6247,77.7069,-0.132842,-0.0842817
+Wisconsin,Midwest,Established patient visit (moderate complexity),Non-facility (office and other),1.02358e+06,75.3141,80.1123,-0.10073,-0.0559363
+Wyoming,West,Established patient visit (moderate complexity),Non-facility (office and other),145843,80.4625,82.3497,-0.0392569,-0.0295696
+Alabama,South,Full eye exam (established patient),Non-facility (office and other),71608,73.9386,83.2561,-0.113907,0.0126453
+Alaska,West,Full eye exam (established patient),Non-facility (office and other),11744,90.8832,75.3907,0.0891592,-0.0830217
+Arizona,West,Full eye exam (established patient),Non-facility (office and other),179663,80.7073,81.9572,-0.0327897,-0.00315289
+Arkansas,South,Full eye exam (established patient),Non-facility (office and other),92918,72.7471,82.1452,-0.128187,-0.000866191
+California,West,Full eye exam (established patient),Non-facility (office and other),853259,96.8685,85.0813,0.160888,0.034845
+Colorado,West,Full eye exam (established patient),Non-facility (office and other),117914,82.4016,79.0565,-0.0124854,-0.0384344
+Connecticut,Northeast,Full eye exam (established patient),Non-facility (office and other),116870,89.2004,83.017,0.0689931,0.00973679
+Delaware,South,Full eye exam (established patient),Non-facility (office and other),37399,81.692,81.1688,-0.0209888,-0.012742
+District of Columbia,South,Full eye exam (established patient),Non-facility (office and other),13582,91.5111,83.5413,0.0966845,0.016114
+Florida,South,Full eye exam (established patient),Non-facility (office and other),703982,84.0962,84.4519,0.00782248,0.0271903
+Georgia,South,Full eye exam (established patient),Non-facility (office and other),211130,79.4213,82.6062,-0.0482014,0.00474059
+Hawaii,West,Full eye exam (established patient),Non-facility (office and other),55430,84.7861,78.6482,0.0160914,-0.0434001
+Idaho,West,Full eye exam (established patient),Non-facility (office and other),49426,72.8676,78.9882,-0.126743,-0.0392652
+Illinois,Midwest,Full eye exam (established patient),Non-facility (office and other),401326,82.314,82.111,-0.0135348,-0.00128183
+Indiana,Midwest,Full eye exam (established patient),Non-facility (office and other),124494,73.9071,80.2944,-0.114285,-0.0233783
+Iowa,Midwest,Full eye exam (established patient),Non-facility (office and other),130197,72.9387,79.0343,-0.12589,-0.0387041
+Kansas,Midwest,Full eye exam (established patient),Non-facility (office and other),133761,72.6939,78.5153,-0.128824,-0.0450172
+Kentucky,South,Full eye exam (established patient),Non-facility (office and other),74997,75.8655,82.8735,-0.0908156,0.00799144
+Louisiana,South,Full eye exam (established patient),Non-facility (office and other),140399,76.0341,82.6757,-0.0887949,0.00558613
+Maine,Northeast,Full eye exam (established patient),Non-facility (office and other),45820,75.2058,76.7293,-0.0987216,-0.0667405
+Maryland,South,Full eye exam (established patient),Non-facility (office and other),276979,89.9498,83.4651,0.0779735,0.015187
+Massachusetts,Northeast,Full eye exam (established patient),Non-facility (office and other),349900,87.5019,80.8485,0.0486377,-0.0166385
+Michigan,Midwest,Full eye exam (established patient),Non-facility (office and other),196285,78.0773,80.9715,-0.064308,-0.0151425
+Minnesota,Midwest,Full eye exam (established patient),Non-facility (office and other),122337,78.2723,77.4516,-0.0619721,-0.0579551
+Mississippi,South,Full eye exam (established patient),Non-facility (office and other),104362,73.255,82.9539,-0.1221,0.00896929
+Missouri,Midwest,Full eye exam (established patient),Non-facility (office and other),165321,76.9852,81.683,-0.0773965,-0.00648862
+Montana,West,Full eye exam (established patient),Non-facility (office and other),48222,76.786,76.2753,-0.0797834,-0.0722619
+Nebraska,Midwest,Full eye exam (established patient),Non-facility (office and other),72248,71.7278,78.4829,-0.140402,-0.045411
+Nevada,West,Full eye exam (established patient),Non-facility (office and other),54141,80.4617,80.947,-0.035733,-0.0154406
+New Hampshire,Northeast,Full eye exam (established patient),Non-facility (office and other),56836,79.2116,77.685,-0.0507146,-0.0551162
+New Jersey,Northeast,Full eye exam (established patient),Non-facility (office and other),403653,96.6851,86.1476,0.15869,0.0478154
+New Mexico,West,Full eye exam (established patient),Non-facility (office and other),46162,73.3328,79.1087,-0.121168,-0.0377996
+New York,Northeast,Full eye exam (established patient),Non-facility (office and other),668194,94.5707,85.2805,0.133352,0.0372686
+North Carolina,South,Full eye exam (established patient),Non-facility (office and other),185826,77.2124,81.6385,-0.074674,-0.00702906
+North Dakota,Midwest,Full eye exam (established patient),Non-facility (office and other),35612,74.0843,74.6546,-0.112162,-0.0919753
+Ohio,Midwest,Full eye exam (established patient),Non-facility (office and other),233041,72.7705,78.3328,-0.127906,-0.0472365
+Oklahoma,South,Full eye exam (established patient),Non-facility (office and other),117382,75.5574,81.7835,-0.0945075,-0.00526601
+Oregon,West,Full eye exam (established patient),Non-facility (office and other),91464,80.3071,78.7463,-0.0375856,-0.0422071
+Pennsylvania,Northeast,Full eye exam (established patient),Non-facility (office and other),384115,80.3443,81.3969,-0.0371406,-0.00996844
+Rhode Island,Northeast,Full eye exam (established patient),Non-facility (office and other),35111,82.3708,81.3084,-0.0128549,-0.011045
+South Carolina,South,Full eye exam (established patient),Non-facility (office and other),166569,76.9655,81.485,-0.0776324,-0.00889659
+South Dakota,Midwest,Full eye exam (established patient),Non-facility (office and other),42570,77.3841,78.5312,-0.0726164,-0.0448234
+Tennessee,South,Full eye exam (established patient),Non-facility (office and other),204660,76.2731,82.5005,-0.0859306,0.00345484
+Texas,South,Full eye exam (established patient),Non-facility (office and other),676467,82.3017,83.1126,-0.0136827,0.0109004
+Utah,West,Full eye exam (established patient),Non-facility (office and other),66903,73.347,77.2262,-0.120998,-0.0606963
+Vermont,Northeast,Full eye exam (established patient),Non-facility (office and other),26285,74.4652,75.5868,-0.107596,-0.0806368
+Virginia,South,Full eye exam (established patient),Non-facility (office and other),337306,82.9507,81.3156,-0.00590469,-0.0109572
+Washington,West,Full eye exam (established patient),Non-facility (office and other),150708,84.3239,79.7487,0.0105518,-0.0300147
+West Virginia,South,Full eye exam (established patient),Non-facility (office and other),39527,72.4597,79.9391,-0.131631,-0.0276996
+Wisconsin,Midwest,Full eye exam (established patient),Non-facility (office and other),116592,72.3078,76.4675,-0.133451,-0.0699244
+Wyoming,West,Full eye exam (established patient),Non-facility (office and other),23688,75.9917,76.4257,-0.0893022,-0.0704327
+Alabama,South,Heart ultrasound,Facility,54581,48.3,49.6128,-0.0437685,0.00706224
+Alaska,West,Heart ultrasound,Facility,7993,67.1676,48.2272,0.329767,-0.0210618
+Arizona,West,Heart ultrasound,Facility,61749,49.4035,49.2477,-0.0219223,-0.000347282
+Arkansas,South,Heart ultrasound,Facility,55454,47.1621,48.7462,-0.0662957,-0.0105278
+California,West,Heart ultrasound,Facility,343302,54.1546,50.012,0.0721394,0.0151669
+Colorado,West,Heart ultrasound,Facility,50685,50.0809,48.4694,-0.00851087,-0.0161469
+Connecticut,Northeast,Heart ultrasound,Facility,34521,52.9115,49.5194,0.047529,0.0051683
+Delaware,South,Heart ultrasound,Facility,11512,50.4584,49.7748,-0.00103626,0.0103511
+District of Columbia,South,Heart ultrasound,Facility,10291,54.2243,49.5036,0.0735204,0.00484708
+Florida,South,Heart ultrasound,Facility,267748,51.0855,49.9737,0.0113784,0.0143896
+Georgia,South,Heart ultrasound,Facility,111730,49.3804,49.1126,-0.022378,-0.00308953
+Hawaii,West,Heart ultrasound,Facility,9594,49.3171,48.4694,-0.0236325,-0.0161451
+Idaho,West,Heart ultrasound,Facility,17707,46.5847,48.0432,-0.0777271,-0.0247976
+Illinois,Midwest,Heart ultrasound,Facility,190727,51.3146,49.4481,0.0159147,0.00371926
+Indiana,Midwest,Heart ultrasound,Facility,112137,47.7511,48.9501,-0.0546346,-0.00638779
+Iowa,Midwest,Heart ultrasound,Facility,37567,47.5284,48.9013,-0.0590451,-0.00737906
+Kansas,Midwest,Heart ultrasound,Facility,48741,48.225,49.3675,-0.0452536,0.00208489
+Kentucky,South,Heart ultrasound,Facility,68238,49.3359,49.0035,-0.0232603,-0.00530382
+Louisiana,South,Heart ultrasound,Facility,44272,48.9164,49.6185,-0.0315657,0.00717864
+Maine,Northeast,Heart ultrasound,Facility,19184,50.1122,48.8866,-0.00789083,-0.00767763
+Maryland,South,Heart ultrasound,Facility,64641,52.7891,50.1683,0.0451055,0.01834
+Massachusetts,Northeast,Heart ultrasound,Facility,121006,51.9915,48.8458,0.0293141,-0.00850637
+Michigan,Midwest,Heart ultrasound,Facility,108587,50.3068,49.2392,-0.00403914,-0.000519245
+Minnesota,Midwest,Heart ultrasound,Facility,66266,47.8651,47.1464,-0.0523788,-0.0430019
+Mississippi,South,Heart ultrasound,Facility,37377,48.7118,49.6518,-0.0356163,0.00785433
+Missouri,Midwest,Heart ultrasound,Facility,96730,48.2204,48.7523,-0.0453438,-0.0104045
+Montana,West,Heart ultrasound,Facility,16465,49.0767,48.2165,-0.0283917,-0.0212797
+Nebraska,Midwest,Heart ultrasound,Facility,32519,47.7464,49.2642,-0.0547284,-1.22615e-05
+Nevada,West,Heart ultrasound,Facility,28719,49.6243,49.4517,-0.0175508,0.00379231
+New Hampshire,Northeast,Heart ultrasound,Facility,32486,49.8309,48.3971,-0.0134594,-0.0176144
+New Jersey,Northeast,Heart ultrasound,Facility,109071,55.2236,50.2048,0.0933035,0.0190809
+New Mexico,West,Heart ultrasound,Facility,22120,48.9209,48.7456,-0.0314759,-0.0105406
+New York,Northeast,Heart ultrasound,Facility,220231,54.6132,49.554,0.0812192,0.0058707
+North Carolina,South,Heart ultrasound,Facility,98424,49.3022,49.5191,-0.0239272,0.00516029
+North Dakota,Midwest,Heart ultrasound,Facility,18486,48.9351,49.1127,-0.0311952,-0.00308827
+Ohio,Midwest,Heart ultrasound,Facility,145401,48.553,48.8067,-0.0387603,-0.00929991
+Oklahoma,South,Heart ultrasound,Facility,67468,47.7056,48.4972,-0.0555356,-0.0155807
+Oregon,West,Heart ultrasound,Facility,46352,50.4869,48.7301,-0.000472479,-0.0108536
+Pennsylvania,Northeast,Heart ultrasound,Facility,195186,49.3719,48.6699,-0.0225478,-0.0120765
+Rhode Island,Northeast,Heart ultrasound,Facility,9226,51.1086,49.9258,0.0118357,0.0134168
+South Carolina,South,Heart ultrasound,Facility,79275,49.0424,49.3601,-0.0290704,0.00193415
+South Dakota,Midwest,Heart ultrasound,Facility,24315,48.0751,48.6218,-0.0482217,-0.0130528
+Tennessee,South,Heart ultrasound,Facility,97519,48.4561,49.3201,-0.0406785,0.00112261
+Texas,South,Heart ultrasound,Facility,235599,50.2691,49.7667,-0.00478467,0.0101875
+Utah,West,Heart ultrasound,Facility,24848,48.858,49.1829,-0.0327209,-0.0016639
+Vermont,Northeast,Heart ultrasound,Facility,8520,47.6447,47.9466,-0.0567417,-0.0267586
+Virginia,South,Heart ultrasound,Facility,104237,50.2902,49.0912,-0.00436731,-0.00352403
+Washington,West,Heart ultrasound,Facility,82331,50.1646,48.3071,-0.00685331,-0.0194407
+West Virginia,South,Heart ultrasound,Facility,20497,49.9522,49.5388,-0.0110584,0.00556064
+Wisconsin,Midwest,Heart ultrasound,Facility,66297,47.7405,48.2812,-0.0548455,-0.0199654
+Wyoming,West,Heart ultrasound,Facility,3227,52.6164,49.8558,0.041686,0.0119966
+Alabama,South,Heart ultrasound,Non-facility (office and other),47046,112.811,126.573,-0.123406,0.0242352
+Alaska,West,Heart ultrasound,Non-facility (office and other),4850,160.292,134.279,0.245544,0.0865925
+Arizona,West,Heart ultrasound,Non-facility (office and other),105312,134.171,136.445,0.0425722,0.104125
+Arkansas,South,Heart ultrasound,Non-facility (office and other),29206,81.7574,89.5058,-0.364706,-0.275713
+California,West,Heart ultrasound,Non-facility (office and other),433700,155.276,134.412,0.206571,0.0876703
+Colorado,West,Heart ultrasound,Non-facility (office and other),18643,113.058,108.195,-0.121484,-0.124478
+Connecticut,Northeast,Heart ultrasound,Non-facility (office and other),33817,112.412,102.424,-0.126505,-0.171179
+Delaware,South,Heart ultrasound,Non-facility (office and other),21472,122.193,122.809,-0.0505051,-0.00621976
+District of Columbia,South,Heart ultrasound,Non-facility (office and other),10645,161.432,139.798,0.254407,0.131254
+Florida,South,Heart ultrasound,Non-facility (office and other),317288,130.977,131.967,0.0177552,0.0678824
+Georgia,South,Heart ultrasound,Non-facility (office and other),73300,118.782,124.236,-0.0770071,0.0053283
+Hawaii,West,Heart ultrasound,Non-facility (office and other),5878,151.243,138.666,0.175232,0.122093
+Idaho,West,Heart ultrasound,Non-facility (office and other),4759,81.102,86.5714,-0.369798,-0.299458
+Illinois,Midwest,Heart ultrasound,Non-facility (office and other),84738,121.877,119.371,-0.0529533,-0.034044
+Indiana,Midwest,Heart ultrasound,Non-facility (office and other),16513,99.7488,106.305,-0.224903,-0.139776
+Iowa,Midwest,Heart ultrasound,Non-facility (office and other),18030,91.2983,97.2961,-0.290568,-0.212674
+Kansas,Midwest,Heart ultrasound,Non-facility (office and other),28100,104.548,112.789,-0.187614,-0.0873059
+Kentucky,South,Heart ultrasound,Non-facility (office and other),15044,111.956,119.954,-0.130045,-0.0293229
+Louisiana,South,Heart ultrasound,Non-facility (office and other),52044,118.893,130.539,-0.0761439,0.056329
+Maine,Northeast,Heart ultrasound,Non-facility (office and other),1878,91.2218,87.5399,-0.291162,-0.291621
+Maryland,South,Heart ultrasound,Non-facility (office and other),108206,146.265,135.052,0.13655,0.0928486
+Massachusetts,Northeast,Heart ultrasound,Non-facility (office and other),63234,127.306,116.044,-0.0107713,-0.0609675
+Michigan,Midwest,Heart ultrasound,Non-facility (office and other),55980,108.954,109.63,-0.153373,-0.112864
+Minnesota,Midwest,Heart ultrasound,Non-facility (office and other),14516,114.909,112.479,-0.107103,-0.0898124
+Mississippi,South,Heart ultrasound,Non-facility (office and other),34524,109.745,122.228,-0.147231,-0.0109241
+Missouri,Midwest,Heart ultrasound,Non-facility (office and other),22695,91.1772,96.4011,-0.291509,-0.219916
+Montana,West,Heart ultrasound,Non-facility (office and other),3933,111.527,109.728,-0.133385,-0.112071
+Nebraska,Midwest,Heart ultrasound,Non-facility (office and other),9661,119.207,129.771,-0.0737039,0.050117
+Nevada,West,Heart ultrasound,Non-facility (office and other),32601,124.845,126.461,-0.0298952,0.023331
+New Hampshire,Northeast,Heart ultrasound,Non-facility (office and other),3995,69.3102,66.5243,-0.461426,-0.461681
+New Jersey,Northeast,Heart ultrasound,Non-facility (office and other),147979,133.802,118.865,0.0397078,-0.0381339
+New Mexico,West,Heart ultrasound,Non-facility (office and other),4659,119.373,128.629,-0.0724136,0.0408734
+New York,Northeast,Heart ultrasound,Non-facility (office and other),316233,149.043,129.714,0.158136,0.0496559
+North Carolina,South,Heart ultrasound,Non-facility (office and other),95898,99.1338,104.211,-0.229682,-0.156714
+North Dakota,Midwest,Heart ultrasound,Non-facility (office and other),3107,77.0814,76.3608,-0.401041,-0.382084
+Ohio,Midwest,Heart ultrasound,Non-facility (office and other),48000,82.1401,86.4053,-0.361732,-0.300802
+Oklahoma,South,Heart ultrasound,Non-facility (office and other),24063,92.8595,100.832,-0.278437,-0.184059
+Oregon,West,Heart ultrasound,Non-facility (office and other),9972,126.758,123.947,-0.0150279,0.0029851
+Pennsylvania,Northeast,Heart ultrasound,Non-facility (office and other),102431,119.472,115.262,-0.0716459,-0.06729
+Rhode Island,Northeast,Heart ultrasound,Non-facility (office and other),8416,113.083,107.909,-0.12129,-0.126794
+South Carolina,South,Heart ultrasound,Non-facility (office and other),57380,115.535,122.405,-0.10224,-0.00949471
+South Dakota,Midwest,Heart ultrasound,Non-facility (office and other),3009,70.9647,71.7435,-0.44857,-0.419447
+Tennessee,South,Heart ultrasound,Non-facility (office and other),46954,99.0146,106.595,-0.230608,-0.137424
+Texas,South,Heart ultrasound,Non-facility (office and other),247619,128.041,130.697,-0.00505669,0.0576074
+Utah,West,Heart ultrasound,Non-facility (office and other),8413,123.414,127.974,-0.041014,0.0355726
+Vermont,Northeast,Heart ultrasound,Non-facility (office and other),2006,66.6662,68.3426,-0.481971,-0.446967
+Virginia,South,Heart ultrasound,Non-facility (office and other),80654,115.319,112.578,-0.103914,-0.0890152
+Washington,West,Heart ultrasound,Non-facility (office and other),29747,118.42,113.134,-0.0798195,-0.0845085
+West Virginia,South,Heart ultrasound,Non-facility (office and other),6906,95.8246,105.132,-0.255396,-0.149263
+Wisconsin,Midwest,Heart ultrasound,Non-facility (office and other),19880,109.508,113.207,-0.14907,-0.0839182
+Wyoming,West,Heart ultrasound,Non-facility (office and other),5401,133.941,129.362,0.0407845,0.0468031
+Alabama,South,Hospital follow-up visit (moderate),Facility,572689,56.3139,59.7615,-0.0635923,0.00780386
+Alaska,West,Hospital follow-up visit (moderate),Facility,51122,78.5735,59.5329,0.306549,0.00394913
+Arizona,West,Hospital follow-up visit (moderate),Facility,579801,58.4812,59.459,-0.0275522,0.00270159
+Arkansas,South,Hospital follow-up visit (moderate),Facility,382342,55.7307,59.7652,-0.0732887,0.00786526
+California,West,Hospital follow-up visit (moderate),Facility,3.19443e+06,63.0918,59.9023,0.0491131,0.0101783
+Colorado,West,Hospital follow-up visit (moderate),Facility,261610,59.3249,58.817,-0.0135231,-0.00812473
+Connecticut,Northeast,Hospital follow-up visit (moderate),Facility,337082,62.5555,58.7029,0.0401956,-0.0100478
+Delaware,South,Hospital follow-up visit (moderate),Facility,164261,59.3772,59.1512,-0.0126536,-0.0024889
+District of Columbia,South,Hospital follow-up visit (moderate),Facility,97242,65.2507,60.0207,0.0850126,0.0121749
+Florida,South,Hospital follow-up visit (moderate),Facility,3.7831e+06,61.0501,59.3797,0.0151629,0.0013654
+Georgia,South,Hospital follow-up visit (moderate),Facility,892353,58.8401,59.4333,-0.0215856,0.00226949
+Hawaii,West,Hospital follow-up visit (moderate),Facility,53880,60.1572,59.7315,0.000315757,0.00729749
+Idaho,West,Hospital follow-up visit (moderate),Facility,80942,56.2904,58.9393,-0.0639819,-0.00606265
+Illinois,Midwest,Hospital follow-up visit (moderate),Facility,1.48142e+06,61.696,59.4458,0.0259034,0.00248013
+Indiana,Midwest,Hospital follow-up visit (moderate),Facility,791033,56.3069,59.0486,-0.0637084,-0.00421816
+Iowa,Midwest,Hospital follow-up visit (moderate),Facility,268558,55.824,58.7712,-0.0717381,-0.00889744
+Kansas,Midwest,Hospital follow-up visit (moderate),Facility,304716,56.2146,58.8413,-0.0652421,-0.00771507
+Kentucky,South,Hospital follow-up visit (moderate),Facility,535008,57.8176,59.2065,-0.0385876,-0.00155646
+Louisiana,South,Hospital follow-up visit (moderate),Facility,564398,57.2616,59.1001,-0.0478322,-0.00335025
+Maine,Northeast,Hospital follow-up visit (moderate),Facility,101509,58.4573,58.7197,-0.0279512,-0.00976558
+Maryland,South,Hospital follow-up visit (moderate),Facility,560623,61.7933,58.9877,0.0275215,-0.0052463
+Massachusetts,Northeast,Hospital follow-up visit (moderate),Facility,792972,61.4455,58.6766,0.0217379,-0.0104913
+Michigan,Midwest,Hospital follow-up visit (moderate),Facility,1.24234e+06,60.8603,59.6721,0.0120084,0.00629651
+Minnesota,Midwest,Hospital follow-up visit (moderate),Facility,324894,57.2033,58.2639,-0.0488021,-0.0174509
+Mississippi,South,Hospital follow-up visit (moderate),Facility,333534,55.5638,58.4922,-0.076064,-0.0136024
+Missouri,Midwest,Hospital follow-up visit (moderate),Facility,768850,57.9911,59.3242,-0.0357033,0.000428579
+Montana,West,Hospital follow-up visit (moderate),Facility,76895,58.5471,58.5981,-0.0264571,-0.0118152
+Nebraska,Midwest,Hospital follow-up visit (moderate),Facility,202572,56.1313,59.3331,-0.0666277,0.000579319
+Nevada,West,Hospital follow-up visit (moderate),Facility,520801,57.2395,58.1758,-0.0482,-0.0189378
+New Hampshire,Northeast,Hospital follow-up visit (moderate),Facility,160118,59.1036,58.6295,-0.017204,-0.0112868
+New Jersey,Northeast,Hospital follow-up visit (moderate),Facility,1.71912e+06,64.4139,59.6588,0.0710987,0.00607199
+New Mexico,West,Hospital follow-up visit (moderate),Facility,112958,57.6917,57.8655,-0.040681,-0.0241706
+New York,Northeast,Hospital follow-up visit (moderate),Facility,2.35853e+06,66.0776,59.7823,0.0987631,0.00815451
+North Carolina,South,Hospital follow-up visit (moderate),Facility,760559,57.2217,58.8296,-0.0484965,-0.00791204
+North Dakota,Midwest,Hospital follow-up visit (moderate),Facility,98184,57.8988,59.1966,-0.0372381,-0.00172216
+Ohio,Midwest,Hospital follow-up visit (moderate),Facility,1.20029e+06,57.2754,58.363,-0.0476043,-0.0157813
+Oklahoma,South,Hospital follow-up visit (moderate),Facility,423790,56.6586,59.1419,-0.0578601,-0.0026456
+Oregon,West,Hospital follow-up visit (moderate),Facility,173854,59.222,58.8651,-0.0152345,-0.00731288
+Pennsylvania,Northeast,Hospital follow-up visit (moderate),Facility,1.68327e+06,59.4205,59.1586,-0.0119343,-0.00236327
+Rhode Island,Northeast,Hospital follow-up visit (moderate),Facility,85531,60.5785,58.9761,0.0073213,-0.00544205
+South Carolina,South,Hospital follow-up visit (moderate),Facility,561766,57.8654,59.3813,-0.0377926,0.00139215
+South Dakota,Midwest,Hospital follow-up visit (moderate),Facility,89827,57.0566,59.1512,-0.0512425,-0.00248856
+Tennessee,South,Hospital follow-up visit (moderate),Facility,771499,56.1982,59.0481,-0.0655151,-0.00422687
+Texas,South,Hospital follow-up visit (moderate),Facility,3.02027e+06,58.8931,59.4239,-0.0207038,0.00210977
+Utah,West,Hospital follow-up visit (moderate),Facility,94246,57.3163,58.7245,-0.0469234,-0.00968374
+Vermont,Northeast,Hospital follow-up visit (moderate),Facility,39753,57.5725,58.5793,-0.0426633,-0.0121327
+Virginia,South,Hospital follow-up visit (moderate),Facility,789149,59.5749,59.245,-0.00936614,-0.000906814
+Washington,West,Hospital follow-up visit (moderate),Facility,360054,60.8667,58.9029,0.0121145,-0.0066751
+West Virginia,South,Hospital follow-up visit (moderate),Facility,249936,59.2873,59.2079,-0.0141485,-0.00153154
+Wisconsin,Midwest,Hospital follow-up visit (moderate),Facility,441469,56.2638,58.8343,-0.0644239,-0.00783291
+Wyoming,West,Hospital follow-up visit (moderate),Facility,33993,57.6969,58.4079,-0.0405947,-0.0150227
+Alabama,South,Large joint injection or drainage,Non-facility (office and other),64388,43.6099,48.7089,-0.112303,-0.000604571
+Alaska,West,Large joint injection or drainage,Non-facility (office and other),8391,52.6651,42.451,0.07202,-0.129003
+Arizona,West,Large joint injection or drainage,Non-facility (office and other),109696,48.1507,48.8371,-0.0198712,0.00202667
+Arkansas,South,Large joint injection or drainage,Non-facility (office and other),52507,44.1562,49.5584,-0.101181,0.0168255
+California,West,Large joint injection or drainage,Non-facility (office and other),316226,53.8175,47.8965,0.0954786,-0.0172728
+Colorado,West,Large joint injection or drainage,Non-facility (office and other),60409,50.1627,48.9449,0.0210833,0.0042386
+Connecticut,Northeast,Large joint injection or drainage,Non-facility (office and other),42371,52.9193,49.1282,0.077195,0.00799924
+Delaware,South,Large joint injection or drainage,Non-facility (office and other),29357,50.4053,51.1135,0.0260218,0.0487319
+District of Columbia,South,Large joint injection or drainage,Non-facility (office and other),5250,59.0844,51.7566,0.202688,0.0619273
+Florida,South,Large joint injection or drainage,Non-facility (office and other),394554,49.2729,47.4937,0.00297133,-0.0255365
+Georgia,South,Large joint injection or drainage,Non-facility (office and other),157118,47.4801,48.528,-0.0335211,-0.00431591
+Hawaii,West,Large joint injection or drainage,Non-facility (office and other),4382,50.0203,47.728,0.0181839,-0.0207305
+Idaho,West,Large joint injection or drainage,Non-facility (office and other),14272,39.9063,42.9482,-0.18769,-0.1188
+Illinois,Midwest,Large joint injection or drainage,Non-facility (office and other),218224,53.1121,50.8048,0.0811205,0.0423984
+Indiana,Midwest,Large joint injection or drainage,Non-facility (office and other),99967,45.1643,49.1184,-0.0806609,0.00779841
+Iowa,Midwest,Large joint injection or drainage,Non-facility (office and other),44551,43.4609,47.4561,-0.115334,-0.0263081
+Kansas,Midwest,Large joint injection or drainage,Non-facility (office and other),54500,44.6894,48.3921,-0.090328,-0.0071041
+Kentucky,South,Large joint injection or drainage,Non-facility (office and other),92453,46.1563,49.1897,-0.0604686,0.00926018
+Louisiana,South,Large joint injection or drainage,Non-facility (office and other),56068,45.3837,48.8942,-0.0761944,0.00319856
+Maine,Northeast,Large joint injection or drainage,Non-facility (office and other),11995,40.5593,41.0094,-0.174398,-0.15858
+Maryland,South,Large joint injection or drainage,Non-facility (office and other),110944,54.2307,50.9359,0.103889,0.0450892
+Massachusetts,Northeast,Large joint injection or drainage,Non-facility (office and other),105475,50.6968,47.7384,0.0319545,-0.0205177
+Michigan,Midwest,Large joint injection or drainage,Non-facility (office and other),90308,48.0711,47.6412,-0.0214927,-0.0225105
+Minnesota,Midwest,Large joint injection or drainage,Non-facility (office and other),49716,46.0428,47.8082,-0.0627784,-0.0190844
+Mississippi,South,Large joint injection or drainage,Non-facility (office and other),56024,43.0152,47.8341,-0.124408,-0.0185524
+Missouri,Midwest,Large joint injection or drainage,Non-facility (office and other),78272,44.7025,47.0801,-0.090061,-0.0340242
+Montana,West,Large joint injection or drainage,Non-facility (office and other),13981,44.8985,44.4338,-0.0860714,-0.0883202
+Nebraska,Midwest,Large joint injection or drainage,Non-facility (office and other),37103,42.5443,46.7542,-0.133993,-0.0407107
+Nevada,West,Large joint injection or drainage,Non-facility (office and other),30893,46.7569,45.8265,-0.0482431,-0.0597446
+New Hampshire,Northeast,Large joint injection or drainage,Non-facility (office and other),22172,46.5399,45.77,-0.0526599,-0.0609044
+New Jersey,Northeast,Large joint injection or drainage,Non-facility (office and other),187309,58.8035,53.0896,0.19697,0.0892779
+New Mexico,West,Large joint injection or drainage,Non-facility (office and other),19693,46.3143,47.6223,-0.0572535,-0.0228997
+New York,Northeast,Large joint injection or drainage,Non-facility (office and other),228521,56.9892,50.4519,0.16004,0.0351582
+North Carolina,South,Large joint injection or drainage,Non-facility (office and other),175604,45.1433,47.1806,-0.0810878,-0.0319619
+North Dakota,Midwest,Large joint injection or drainage,Non-facility (office and other),7516,44.7245,45.773,-0.0896142,-0.0608422
+Ohio,Midwest,Large joint injection or drainage,Non-facility (office and other),161468,45.5167,47.2075,-0.0734888,-0.0314096
+Oklahoma,South,Large joint injection or drainage,Non-facility (office and other),54276,43.8,47.1982,-0.108432,-0.0316006
+Oregon,West,Large joint injection or drainage,Non-facility (office and other),33765,46.6893,46.6557,-0.04962,-0.0427313
+Pennsylvania,Northeast,Large joint injection or drainage,Non-facility (office and other),256766,50.7912,51.0304,0.0338762,0.0470283
+Rhode Island,Northeast,Large joint injection or drainage,Non-facility (office and other),10132,48.2434,46.9133,-0.0179846,-0.037445
+South Carolina,South,Large joint injection or drainage,Non-facility (office and other),132956,46.8339,49.4745,-0.0466749,0.0151048
+South Dakota,Midwest,Large joint injection or drainage,Non-facility (office and other),16040,40.9105,42.8164,-0.167248,-0.121506
+Tennessee,South,Large joint injection or drainage,Non-facility (office and other),127146,43.6884,48.0364,-0.110704,-0.0144019
+Texas,South,Large joint injection or drainage,Non-facility (office and other),273232,49.3322,50.348,0.00417718,0.0330254
+Utah,West,Large joint injection or drainage,Non-facility (office and other),33898,43.7417,42.994,-0.109619,-0.117862
+Vermont,Northeast,Large joint injection or drainage,Non-facility (office and other),4186,34.918,36.359,-0.289228,-0.253995
+Virginia,South,Large joint injection or drainage,Non-facility (office and other),138222,48.5444,48.2516,-0.0118587,-0.0099873
+Washington,West,Large joint injection or drainage,Non-facility (office and other),52415,48.1436,46.3684,-0.0200156,-0.0486271
+West Virginia,South,Large joint injection or drainage,Non-facility (office and other),21052,42.881,44.9854,-0.12714,-0.0770024
+Wisconsin,Midwest,Large joint injection or drainage,Non-facility (office and other),52140,45.2429,48.7073,-0.0790609,-0.000636951
+Wyoming,West,Large joint injection or drainage,Non-facility (office and other),9501,45.8286,46.3591,-0.0671389,-0.048817
+Alabama,South,New patient visit (moderate complexity),Facility,13737,86.6999,92.6559,-0.0651916,0.000662
+Alaska,West,New patient visit (moderate complexity),Facility,2490,116.695,90.0676,0.258219,-0.0272904
+Arizona,West,New patient visit (moderate complexity),Facility,16490,92.6166,93.9967,-0.0013969,0.0151424
+Arkansas,South,New patient visit (moderate complexity),Facility,16703,86.2493,93.3692,-0.0700496,0.0083659
+California,West,New patient visit (moderate complexity),Facility,97747,99.7363,93.574,0.0753685,0.0105779
+Colorado,West,New patient visit (moderate complexity),Facility,16700,92.912,92.1112,0.00178833,-0.00521996
+Connecticut,Northeast,New patient visit (moderate complexity),Facility,11119,97.2688,92.4462,0.0487637,-0.00160257
+Delaware,South,New patient visit (moderate complexity),Facility,5897,93.6205,93.8924,0.00942737,0.014016
+District of Columbia,South,New patient visit (moderate complexity),Facility,4668,104.757,93.7371,0.129504,0.0123396
+Florida,South,New patient visit (moderate complexity),Facility,60804,97.1748,93.5601,0.0477503,0.0104272
+Georgia,South,New patient visit (moderate complexity),Facility,16644,91.7254,93.3051,-0.0110065,0.00767378
+Hawaii,West,New patient visit (moderate complexity),Facility,4159,90.1724,91.0834,-0.0277504,-0.0163201
+Idaho,West,New patient visit (moderate complexity),Facility,15843,85.3254,90.8434,-0.0800121,-0.0189116
+Illinois,Midwest,New patient visit (moderate complexity),Facility,65517,97.3949,92.522,0.0501236,-0.000783859
+Indiana,Midwest,New patient visit (moderate complexity),Facility,24332,85.8538,91.0717,-0.0743147,-0.0164463
+Iowa,Midwest,New patient visit (moderate complexity),Facility,22898,87.0555,93.1027,-0.061358,0.00548773
+Kansas,Midwest,New patient visit (moderate complexity),Facility,19104,88.088,92.8027,-0.0502254,0.0022475
+Kentucky,South,New patient visit (moderate complexity),Facility,20701,89.6248,92.4644,-0.0336554,-0.00140562
+Louisiana,South,New patient visit (moderate complexity),Facility,21250,90.64,93.7097,-0.0227092,0.012043
+Maine,Northeast,New patient visit (moderate complexity),Facility,9189,88.6524,90.2661,-0.0441396,-0.025147
+Maryland,South,New patient visit (moderate complexity),Facility,22229,98.7576,94.5482,0.0648162,0.0210987
+Massachusetts,Northeast,New patient visit (moderate complexity),Facility,57791,97.4503,92.6244,0.0507206,0.000322339
+Michigan,Midwest,New patient visit (moderate complexity),Facility,43566,92.5606,91.6377,-0.0020013,-0.0103335
+Minnesota,Midwest,New patient visit (moderate complexity),Facility,20969,89.7233,92.1377,-0.0325935,-0.00493355
+Mississippi,South,New patient visit (moderate complexity),Facility,12069,88.4095,92.454,-0.0467584,-0.0015177
+Missouri,Midwest,New patient visit (moderate complexity),Facility,40437,89.2614,92.1318,-0.0375735,-0.00499733
+Montana,West,New patient visit (moderate complexity),Facility,11211,90.7674,90.9404,-0.0213359,-0.0178641
+Nebraska,Midwest,New patient visit (moderate complexity),Facility,13491,86.3471,92.9625,-0.0689959,0.00397401
+Nevada,West,New patient visit (moderate complexity),Facility,4506,91.1483,92.6526,-0.0172284,0.000626761
+New Hampshire,Northeast,New patient visit (moderate complexity),Facility,15539,90.564,90.4643,-0.0235288,-0.0230067
+New Jersey,Northeast,New patient visit (moderate complexity),Facility,13754,103.007,96.2386,0.110632,0.0393544
+New Mexico,West,New patient visit (moderate complexity),Facility,13533,88.3029,88.4094,-0.0479076,-0.0451983
+New York,Northeast,New patient visit (moderate complexity),Facility,47558,99.7705,93.8864,0.0757369,0.013952
+North Carolina,South,New patient visit (moderate complexity),Facility,30664,87.4255,91.011,-0.0573678,-0.0171017
+North Dakota,Midwest,New patient visit (moderate complexity),Facility,13166,89.2007,92.4056,-0.0382275,-0.00204016
+Ohio,Midwest,New patient visit (moderate complexity),Facility,72814,89.1954,91.7857,-0.0382853,-0.00873495
+Oklahoma,South,New patient visit (moderate complexity),Facility,15306,89.8078,94.1067,-0.0316821,0.0163309
+Oregon,West,New patient visit (moderate complexity),Facility,11338,91.1108,90.6505,-0.0176327,-0.0209955
+Pennsylvania,Northeast,New patient visit (moderate complexity),Facility,63319,94.0843,93.5895,0.014428,0.0107457
+Rhode Island,Northeast,New patient visit (moderate complexity),Facility,3497,94.6398,92.9325,0.0204176,0.00364978
+South Carolina,South,New patient visit (moderate complexity),Facility,18133,88.9527,92.5365,-0.0409017,-0.000627385
+South Dakota,Midwest,New patient visit (moderate complexity),Facility,15690,88.997,92.9002,-0.0404246,0.00330098
+Tennessee,South,New patient visit (moderate complexity),Facility,19562,87.8825,92.9451,-0.0524406,0.00378556
+Texas,South,New patient visit (moderate complexity),Facility,71965,92.4416,93.3302,-0.00328399,0.00794514
+Utah,West,New patient visit (moderate complexity),Facility,7152,89.8344,91.3331,-0.0313955,-0.0136233
+Vermont,Northeast,New patient visit (moderate complexity),Facility,6168,85.888,89.1683,-0.0739459,-0.037003
+Virginia,South,New patient visit (moderate complexity),Facility,36832,92.2952,92.8858,-0.00486198,0.00314506
+Washington,West,New patient visit (moderate complexity),Facility,35989,94.1193,91.1371,0.0148047,-0.0157402
+West Virginia,South,New patient visit (moderate complexity),Facility,18486,90.409,90.5885,-0.0251998,-0.0216648
+Wisconsin,Midwest,New patient visit (moderate complexity),Facility,37197,87.4337,91.8966,-0.0572797,-0.00753824
+Wyoming,West,New patient visit (moderate complexity),Facility,933,84.2759,86.7315,-0.0913276,-0.0633192
+Alabama,South,New patient visit (moderate complexity),Non-facility (office and other),168105,99.9765,111.289,-0.106283,0.00325615
+Alaska,West,New patient visit (moderate complexity),Non-facility (office and other),22278,133.514,107.51,0.193514,-0.0308105
+Arizona,West,New patient visit (moderate complexity),Non-facility (office and other),365460,107.076,109.468,-0.0428164,-0.0131585
+Arkansas,South,New patient visit (moderate complexity),Non-facility (office and other),109898,99.5675,110.8,-0.109939,-0.0011473
+California,West,New patient visit (moderate complexity),Non-facility (office and other),1.19208e+06,122.324,112.568,0.0934892,0.0147925
+Colorado,West,New patient visit (moderate complexity),Non-facility (office and other),165897,111.109,109.557,-0.00676614,-0.0123569
+Connecticut,Northeast,New patient visit (moderate complexity),Non-facility (office and other),107932,120.005,111.972,0.0727609,0.00941482
+Delaware,South,New patient visit (moderate complexity),Non-facility (office and other),55117,110.658,111.167,-0.0107966,0.0021546
+District of Columbia,South,New patient visit (moderate complexity),Non-facility (office and other),31789,127.57,114.404,0.140381,0.0313384
+Florida,South,New patient visit (moderate complexity),Non-facility (office and other),1.17165e+06,113.4,111.227,0.0137138,0.00270099
+Georgia,South,New patient visit (moderate complexity),Non-facility (office and other),349669,108.148,110.956,-0.0332345,0.000254173
+Hawaii,West,New patient visit (moderate complexity),Non-facility (office and other),29639,111.163,109.391,-0.00628457,-0.0138503
+Idaho,West,New patient visit (moderate complexity),Non-facility (office and other),42910,97.5203,105.644,-0.12824,-0.0476266
+Illinois,Midwest,New patient visit (moderate complexity),Non-facility (office and other),413112,114.575,111.367,0.0242194,0.00395822
+Indiana,Midwest,New patient visit (moderate complexity),Non-facility (office and other),226132,103.059,110.691,-0.0787282,-0.00213579
+Iowa,Midwest,New patient visit (moderate complexity),Non-facility (office and other),79209,102.842,110.638,-0.0806636,-0.00260747
+Kansas,Midwest,New patient visit (moderate complexity),Non-facility (office and other),104400,102.125,110.114,-0.0870766,-0.0073378
+Kentucky,South,New patient visit (moderate complexity),Non-facility (office and other),144417,103.996,110.386,-0.0703528,-0.00488327
+Louisiana,South,New patient visit (moderate complexity),Non-facility (office and other),139450,102.789,109.858,-0.0811426,-0.00963952
+Maine,Northeast,New patient visit (moderate complexity),Non-facility (office and other),28491,99.2569,100.588,-0.112716,-0.0932087
+Maryland,South,New patient visit (moderate complexity),Non-facility (office and other),328439,119.049,112.409,0.06421,0.0133579
+Massachusetts,Northeast,New patient visit (moderate complexity),Non-facility (office and other),264406,116.517,110.617,0.041581,-0.00279894
+Michigan,Midwest,New patient visit (moderate complexity),Non-facility (office and other),234347,107.735,108.651,-0.0369272,-0.0205224
+Minnesota,Midwest,New patient visit (moderate complexity),Non-facility (office and other),121088,109.892,112.16,-0.0176495,0.0111071
+Mississippi,South,New patient visit (moderate complexity),Non-facility (office and other),119215,99.8066,109.559,-0.107802,-0.0123403
+Missouri,Midwest,New patient visit (moderate complexity),Non-facility (office and other),173182,104.532,109.524,-0.0655617,-0.012652
+Montana,West,New patient visit (moderate complexity),Non-facility (office and other),30271,104.712,105.089,-0.0639516,-0.0526347
+Nebraska,Midwest,New patient visit (moderate complexity),Non-facility (office and other),62449,101.979,111.016,-0.0883853,0.000801384
+Nevada,West,New patient visit (moderate complexity),Non-facility (office and other),109556,106.841,109.123,-0.0449172,-0.0162717
+New Hampshire,Northeast,New patient visit (moderate complexity),Non-facility (office and other),52996,103.6,102.651,-0.0738917,-0.0746123
+New Jersey,Northeast,New patient visit (moderate complexity),Non-facility (office and other),393185,125.957,115.145,0.125965,0.0380158
+New Mexico,West,New patient visit (moderate complexity),Non-facility (office and other),49042,99.8925,104.034,-0.107034,-0.0621421
+New York,Northeast,New patient visit (moderate complexity),Non-facility (office and other),746895,129.567,115.498,0.158234,0.0412054
+North Carolina,South,New patient visit (moderate complexity),Non-facility (office and other),389087,102.71,108.189,-0.0818504,-0.0246923
+North Dakota,Midwest,New patient visit (moderate complexity),Non-facility (office and other),15531,99.439,103.045,-0.111088,-0.0710616
+Ohio,Midwest,New patient visit (moderate complexity),Non-facility (office and other),333928,103.489,107.718,-0.0748817,-0.0289355
+Oklahoma,South,New patient visit (moderate complexity),Non-facility (office and other),156536,102.537,110.486,-0.0833931,-0.00397677
+Oregon,West,New patient visit (moderate complexity),Non-facility (office and other),121084,106.281,107.028,-0.0499287,-0.0351525
+Pennsylvania,Northeast,New patient visit (moderate complexity),Non-facility (office and other),447034,111.224,111.199,-0.00574262,0.0024477
+Rhode Island,Northeast,New patient visit (moderate complexity),Non-facility (office and other),30957,112.309,109.987,0.00395725,-0.00847615
+South Carolina,South,New patient visit (moderate complexity),Non-facility (office and other),270987,104.611,110.336,-0.0648513,-0.00533277
+South Dakota,Midwest,New patient visit (moderate complexity),Non-facility (office and other),23410,102.391,107.439,-0.0846984,-0.031448
+Tennessee,South,New patient visit (moderate complexity),Non-facility (office and other),290719,101.882,110.545,-0.0892533,-0.00344925
+Texas,South,New patient visit (moderate complexity),Non-facility (office and other),857571,109.45,111.716,-0.0215962,0.00710701
+Utah,West,New patient visit (moderate complexity),Non-facility (office and other),77263,104.259,108.435,-0.0680027,-0.0224721
+Vermont,Northeast,New patient visit (moderate complexity),Non-facility (office and other),10577,95.6973,99.1917,-0.144536,-0.105798
+Virginia,South,New patient visit (moderate complexity),Non-facility (office and other),357086,109.517,108.956,-0.0209959,-0.0177732
+Washington,West,New patient visit (moderate complexity),Non-facility (office and other),207300,111.485,108.61,-0.00340458,-0.020889
+West Virginia,South,New patient visit (moderate complexity),Non-facility (office and other),35048,98.4649,103.414,-0.119796,-0.0677366
+Wisconsin,Midwest,New patient visit (moderate complexity),Non-facility (office and other),115287,101.995,108.493,-0.0882357,-0.0219515
+Wyoming,West,New patient visit (moderate complexity),Non-facility (office and other),17606,103.571,105.356,-0.074155,-0.0502229
+Alabama,South,Physical therapy exercise,Non-facility (office and other),792870,15.8164,16.8406,-0.0981886,-0.0240706
+Alaska,West,Physical therapy exercise,Non-facility (office and other),152739,22.7796,17.6007,0.298839,0.0199792
+Arizona,West,Physical therapy exercise,Non-facility (office and other),1.58615e+06,16.8857,17.0921,-0.0372195,-0.00949163
+Arkansas,South,Physical therapy exercise,Non-facility (office and other),820122,16.1207,17.2213,-0.0808368,-0.00200814
+California,West,Physical therapy exercise,Non-facility (office and other),6.04326e+06,18.8526,17.5079,0.0749282,0.014601
+Colorado,West,Physical therapy exercise,Non-facility (office and other),864142,17.6767,17.4542,0.00788557,0.0114898
+Connecticut,Northeast,Physical therapy exercise,Non-facility (office and other),660131,18.5027,17.6255,0.0549789,0.0214151
+Delaware,South,Physical therapy exercise,Non-facility (office and other),492771,17.0502,16.9288,-0.0278372,-0.0189592
+District of Columbia,South,Physical therapy exercise,Non-facility (office and other),88017,18.9128,17.4414,0.078365,0.0107516
+Florida,South,Physical therapy exercise,Non-facility (office and other),4.6689e+06,16.8988,16.8681,-0.0364728,-0.0224719
+Georgia,South,Physical therapy exercise,Non-facility (office and other),1.46255e+06,16.7616,17.1839,-0.0442956,-0.00417373
+Hawaii,West,Physical therapy exercise,Non-facility (office and other),278962,18.2915,17.7857,0.0429366,0.0307
+Idaho,West,Physical therapy exercise,Non-facility (office and other),385134,16.6608,17.4193,-0.0500385,0.00946712
+Illinois,Midwest,Physical therapy exercise,Non-facility (office and other),2.93602e+06,17.1848,16.9847,-0.0201633,-0.0157192
+Indiana,Midwest,Physical therapy exercise,Non-facility (office and other),906256,16.3627,16.8793,-0.0670391,-0.0218265
+Iowa,Midwest,Physical therapy exercise,Non-facility (office and other),615227,16.4609,17.0844,-0.061437,-0.00994162
+Kansas,Midwest,Physical therapy exercise,Non-facility (office and other),572789,16.4836,17.2889,-0.0601437,0.00190952
+Kentucky,South,Physical therapy exercise,Non-facility (office and other),600014,16.1389,16.929,-0.0797986,-0.0189479
+Louisiana,South,Physical therapy exercise,Non-facility (office and other),1.18842e+06,16.6445,17.4733,-0.0509683,0.0125999
+Maine,Northeast,Physical therapy exercise,Non-facility (office and other),190050,17.1831,17.4732,-0.0202611,0.0125918
+Maryland,South,Physical therapy exercise,Non-facility (office and other),1.7378e+06,17.8945,17.0813,0.0203031,-0.0101209
+Massachusetts,Northeast,Physical therapy exercise,Non-facility (office and other),1.52174e+06,18.3699,17.481,0.0474056,0.0130455
+Michigan,Midwest,Physical therapy exercise,Non-facility (office and other),1.37299e+06,16.9253,17.0474,-0.0349595,-0.0120863
+Minnesota,Midwest,Physical therapy exercise,Non-facility (office and other),562155,17.5462,17.6072,0.000444773,0.0203578
+Mississippi,South,Physical therapy exercise,Non-facility (office and other),912980,15.8885,16.9284,-0.0940735,-0.0189812
+Missouri,Midwest,Physical therapy exercise,Non-facility (office and other),801034,16.4733,17.0171,-0.0607334,-0.0138371
+Montana,West,Physical therapy exercise,Non-facility (office and other),290739,17.6041,17.7055,0.00374559,0.026054
+Nebraska,Midwest,Physical therapy exercise,Non-facility (office and other),602656,16.5599,17.1506,-0.0557915,-0.00610214
+Nevada,West,Physical therapy exercise,Non-facility (office and other),650325,17.5462,17.637,0.000442145,0.0220838
+New Hampshire,Northeast,Physical therapy exercise,Non-facility (office and other),226095,17.7126,17.5827,0.00993072,0.0189386
+New Jersey,Northeast,Physical therapy exercise,Non-facility (office and other),4.8968e+06,19.0302,17.6134,0.0850593,0.0207138
+New Mexico,West,Physical therapy exercise,Non-facility (office and other),324117,16.1738,16.9393,-0.0778058,-0.0183488
+New York,Northeast,Physical therapy exercise,Non-facility (office and other),6.80724e+06,19.0676,17.5639,0.0871915,0.0178463
+North Carolina,South,Physical therapy exercise,Non-facility (office and other),1.6898e+06,16.6773,17.1171,-0.0491003,-0.00804233
+North Dakota,Midwest,Physical therapy exercise,Non-facility (office and other),135180,17.7607,17.9257,0.0126756,0.0388118
+Ohio,Midwest,Physical therapy exercise,Non-facility (office and other),1.29766e+06,16.3974,16.8735,-0.0650563,-0.0221623
+Oklahoma,South,Physical therapy exercise,Non-facility (office and other),582658,16.0219,16.8989,-0.0864667,-0.0206898
+Oregon,West,Physical therapy exercise,Non-facility (office and other),466431,17.2618,17.3171,-0.0157754,0.00354636
+Pennsylvania,Northeast,Physical therapy exercise,Non-facility (office and other),2.80113e+06,17.3934,17.2805,-0.00826796,0.00142576
+Rhode Island,Northeast,Physical therapy exercise,Non-facility (office and other),270236,17.7152,17.2353,0.0100791,-0.00119358
+South Carolina,South,Physical therapy exercise,Non-facility (office and other),1.61636e+06,16.45,17.0621,-0.0620619,-0.0112299
+South Dakota,Midwest,Physical therapy exercise,Non-facility (office and other),247610,17.5493,17.7416,0.000619092,0.0281453
+Tennessee,South,Physical therapy exercise,Non-facility (office and other),1.35924e+06,16.3352,17.1358,-0.0686073,-0.00696104
+Texas,South,Physical therapy exercise,Non-facility (office and other),2.94156e+06,16.6719,16.9822,-0.0494091,-0.0158602
+Utah,West,Physical therapy exercise,Non-facility (office and other),529992,16.9095,17.3963,-0.0358623,0.00813506
+Vermont,Northeast,Physical therapy exercise,Non-facility (office and other),120727,17.4207,17.5498,-0.00671368,0.0170284
+Virginia,South,Physical therapy exercise,Non-facility (office and other),1.75931e+06,17.3095,17.1706,-0.0130506,-0.00494536
+Washington,West,Physical therapy exercise,Non-facility (office and other),1.07058e+06,17.6372,17.1617,0.00562947,-0.00545866
+West Virginia,South,Physical therapy exercise,Non-facility (office and other),285436,15.9649,16.7461,-0.0897214,-0.0295468
+Wisconsin,Midwest,Physical therapy exercise,Non-facility (office and other),617152,17.0797,17.4738,-0.0261547,0.0126245
+Wyoming,West,Physical therapy exercise,Non-facility (office and other),339470,17.3551,17.4764,-0.0104543,0.0127789

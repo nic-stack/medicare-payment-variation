@@ -1,0 +1,31 @@
+procedure_name,procedure_category,place_of_service,measure,spread
+Chest X-ray (2 views),Imaging,Facility,Actual payment,0.0406705
+Chest X-ray (2 views),Imaging,Facility,After local cost adjustment,0.011429
+Chest X-ray (2 views),Imaging,Non-facility (office and other),Actual payment,0.172141
+Chest X-ray (2 views),Imaging,Non-facility (office and other),After local cost adjustment,0.131827
+Emergency visit (highest level),Hospital and emergency visits,Facility,Actual payment,0.044284
+Emergency visit (highest level),Hospital and emergency visits,Facility,After local cost adjustment,0.00874191
+Established patient visit (low complexity),Office visits,Facility,Actual payment,0.0606106
+Established patient visit (low complexity),Office visits,Facility,After local cost adjustment,0.021991
+Established patient visit (low complexity),Office visits,Non-facility (office and other),Actual payment,0.0891224
+Established patient visit (low complexity),Office visits,Non-facility (office and other),After local cost adjustment,0.0319706
+Established patient visit (moderate complexity),Office visits,Facility,Actual payment,0.0541914
+Established patient visit (moderate complexity),Office visits,Facility,After local cost adjustment,0.0169006
+Established patient visit (moderate complexity),Office visits,Non-facility (office and other),Actual payment,0.0867276
+Established patient visit (moderate complexity),Office visits,Non-facility (office and other),After local cost adjustment,0.0306164
+Full eye exam (established patient),Eye care,Non-facility (office and other),Actual payment,0.0940592
+Full eye exam (established patient),Eye care,Non-facility (office and other),After local cost adjustment,0.0305259
+Heart ultrasound,Imaging,Facility,Actual payment,0.0468864
+Heart ultrasound,Imaging,Facility,After local cost adjustment,0.0123694
+Heart ultrasound,Imaging,Non-facility (office and other),Actual payment,0.150588
+Heart ultrasound,Imaging,Non-facility (office and other),After local cost adjustment,0.100018
+Hospital follow-up visit (moderate),Hospital and emergency visits,Facility,Actual payment,0.0488356
+Hospital follow-up visit (moderate),Hospital and emergency visits,Facility,After local cost adjustment,0.00730212
+Large joint injection or drainage,Minor procedures,Non-facility (office and other),Actual payment,0.0872676
+Large joint injection or drainage,Minor procedures,Non-facility (office and other),After local cost adjustment,0.0392574
+New patient visit (moderate complexity),Office visits,Facility,Actual payment,0.0500578
+New patient visit (moderate complexity),Office visits,Facility,After local cost adjustment,0.0128048
+New patient visit (moderate complexity),Office visits,Non-facility (office and other),Actual payment,0.0760529
+New patient visit (moderate complexity),Office visits,Non-facility (office and other),After local cost adjustment,0.0207584
+Physical therapy exercise,Therapy,Non-facility (office and other),Actual payment,0.0610038
+Physical therapy exercise,Therapy,Non-facility (office and other),After local cost adjustment,0.0158965

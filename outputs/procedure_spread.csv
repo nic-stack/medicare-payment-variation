@@ -1,0 +1,16 @@
+procedure_name,procedure_category,procedure_id,place_of_service,states,services,mean_payment,mean_standardized,cv_payment,cv_standardized,coverage
+Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),51,3.2458e+06,16.1573,16.1301,0.172141,0.131827,0.938493
+Heart ultrasound,Imaging,93306,Non-facility (office and other),51,2.94034e+06,128.692,123.578,0.150588,0.100018,0.98763
+Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),51,4.4274e+06,49.1269,48.7384,0.0872676,0.0392574,0.946795
+Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),51,6.46256e+07,59.3286,59.3784,0.0891224,0.0319706,0.983802
+Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),51,9.53482e+07,83.7502,84.859,0.0867276,0.0306164,0.989235
+Full eye exam (established patient),Eye care,92014,Non-facility (office and other),51,9.06438e+06,83.4434,82.2164,0.0940592,0.0305259,0.995671
+Established patient visit (low complexity),Office visits,99213,Facility,51,4.50194e+06,43.9553,43.9543,0.0606106,0.021991,0.935844
+New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),51,1.13897e+07,111.866,110.928,0.0760529,0.0207584,0.919517
+Established patient visit (moderate complexity),Office visits,99214,Facility,51,8.29492e+06,65.2614,65.5769,0.0541914,0.0169006,0.960462
+Physical therapy exercise,Therapy,97110,Non-facility (office and other),51,6.41417e+07,17.5384,17.2559,0.0610038,0.0158965,0.982107
+New patient visit (moderate complexity),Office visits,99204,Facility,51,1.26086e+06,92.7462,92.5946,0.0500578,0.0128048,0.813248
+Heart ultrasound,Imaging,93306,Facility,51,3.84116e+06,50.5108,49.2648,0.0468864,0.0123694,0.996977
+Chest X-ray (2 views),Imaging,71046,Facility,51,3.45881e+06,7.45981,7.37626,0.0406705,0.011429,0.993053
+Emergency visit (highest level),Hospital and emergency visits,99285,Facility,51,9.06258e+06,130.734,128.279,0.044284,0.00874191,0.989727
+Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,51,3.45491e+07,60.1382,59.2988,0.0488356,0.00730212,0.976017

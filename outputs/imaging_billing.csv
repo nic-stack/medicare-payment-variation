@@ -1,0 +1,9 @@
+procedure_name,setting,billed,services,share,avg_payment
+Chest X-ray (2 views),Off-campus hospital,Reading only,296685,0.0916857,7.12719
+Chest X-ray (2 views),Office and other,Full service,1.4576e+06,0.450449,22.2428
+Chest X-ray (2 views),Office and other,Reading only,708264,0.218878,7.18146
+Chest X-ray (2 views),Office and other,Scan only,773340,0.238988,15.4464
+Heart ultrasound,Off-campus hospital,Reading only,296801,0.10087,48.5117
+Heart ultrasound,Office and other,Full service,2.36201e+06,0.802749,144.675
+Heart ultrasound,Office and other,Reading only,168644,0.0573151,48.9922
+Heart ultrasound,Office and other,Scan only,114947,0.0390657,88.4941

@@ -1,0 +1,19 @@
+name: 'cms_claims_pipeline'
+version: '2.0.0'
+config-version: 2
+profile: 'cms_claims_pipeline'
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  cms_claims_pipeline:
+    staging:
+      +materialized: table   # scans the 3 GB CSV once
+    marts:
+      +materialized: table
+
+seeds:
+  cms_claims_pipeline:
+    +column_types: {hcpcs_code: varchar}

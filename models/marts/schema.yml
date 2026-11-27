@@ -1,0 +1,32 @@
+version: 2
+models:
+  - name: dim_provider
+    columns:
+      - name: provider_id
+        data_tests: [unique, not_null]
+  - name: dim_procedure
+    columns:
+      - name: procedure_id
+        data_tests: [unique, not_null]
+  - name: dim_geography
+    columns:
+      - name: geography_id
+        data_tests: [unique, not_null]
+  - name: fact_provider_service
+    columns:
+      - name: provider_id
+        data_tests:
+          - not_null
+          - relationships: {arguments: {to: ref('dim_provider'), field: provider_id}}
+      - name: procedure_id
+        data_tests:
+          - not_null
+          - relationships: {arguments: {to: ref('dim_procedure'), field: procedure_id}}
+      - name: geography_id
+        data_tests:
+          - relationships: {arguments: {to: ref('dim_geography'), field: geography_id}}
+      - name: place_of_service
+        data_tests:
+          - accepted_values: {arguments: {values: ['F', 'O']}}
+      - name: services
+        data_tests: [not_null]

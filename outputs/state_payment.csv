@@ -1,0 +1,766 @@
+state_name,region,state,procedure_name,procedure_category,procedure_id,place_of_service,services,avg_allowed,avg_payment,avg_standardized,coverage
+Alaska,West,AK,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),8391,72.3676,52.6651,42.451,0.889405
+Alabama,South,AL,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),64388,59.9768,43.6099,48.7089,0.947413
+Arkansas,South,AR,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),52507,61.1368,44.1562,49.5584,0.951645
+Arizona,West,AZ,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),109696,64.8919,48.1507,48.8371,0.945194
+California,West,CA,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),316226,71.286,53.8175,47.8965,0.940403
+Colorado,West,CO,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),60409,68.172,50.1627,48.9449,0.904749
+Connecticut,Northeast,CT,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),42371,70.3913,52.9193,49.1282,0.947818
+District of Columbia,South,DC,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),5250,79.2533,59.0844,51.7566,0.931048
+Delaware,South,DE,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),29357,67.8945,50.4053,51.1135,0.979664
+Florida,South,FL,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),394554,65.964,49.2729,47.4937,0.960376
+Georgia,South,GA,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),157118,64.5328,47.4801,48.528,0.953945
+Hawaii,West,HI,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),4382,67.5164,50.0203,47.728,0.872661
+Iowa,Midwest,IA,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),44551,61.1376,43.4609,47.4561,0.932482
+Idaho,West,ID,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),14272,55.0505,39.9063,42.9482,0.857904
+Illinois,Midwest,IL,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),218224,71.3846,53.1121,50.8048,0.963377
+Indiana,Midwest,IN,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),99967,62.2719,45.1643,49.1184,0.93818
+Kansas,Midwest,KS,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),54500,61.4954,44.6894,48.3921,0.941872
+Kentucky,South,KY,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),92453,63.1163,46.1563,49.1897,0.970093
+Louisiana,South,LA,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),56068,61.9519,45.3837,48.8942,0.944817
+Massachusetts,Northeast,MA,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),105475,67.9926,50.6968,47.7384,0.970126
+Maryland,South,MD,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),110944,73.0053,54.2307,50.9359,0.97177
+Maine,Northeast,ME,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),11995,55.0214,40.5593,41.0094,0.921801
+Michigan,Midwest,MI,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),90308,65.464,48.0711,47.6412,0.89631
+Minnesota,Midwest,MN,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),49716,63.4669,46.0428,47.8082,0.875895
+Missouri,Midwest,MO,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),78272,61.8744,44.7025,47.0801,0.941307
+Mississippi,South,MS,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),56024,58.7702,43.0152,47.8341,0.966711
+Montana,West,MT,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),13981,62.0896,44.8985,44.4338,0.924683
+North Carolina,South,NC,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),175604,61.6858,45.1433,47.1806,0.946265
+North Dakota,Midwest,ND,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),7516,62.366,44.7245,45.773,0.87959
+Nebraska,Midwest,NE,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),37103,58.9898,42.5443,46.7542,0.930437
+New Hampshire,Northeast,NH,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),22172,62.8252,46.5399,45.77,0.959093
+New Jersey,Northeast,NJ,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),187309,77.4818,58.8035,53.0896,0.973536
+New Mexico,West,NM,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),19693,65.0304,46.3143,47.6223,0.922511
+Nevada,West,NV,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),30893,63.3764,46.7569,45.8265,0.929531
+New York,Northeast,NY,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),228521,74.8702,56.9892,50.4519,0.953956
+Ohio,Midwest,OH,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),161468,62.4492,45.5167,47.2075,0.939728
+Oklahoma,South,OK,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),54276,60.2025,43.8,47.1982,0.934372
+Oregon,West,OR,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),33765,63.5859,46.6893,46.6557,0.884111
+Pennsylvania,Northeast,PA,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),256766,68.935,50.7912,51.0304,0.958569
+Rhode Island,Northeast,RI,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),10132,64.7851,48.2434,46.9133,0.940387
+South Carolina,South,SC,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),132956,63.3678,46.8339,49.4745,0.96814
+South Dakota,Midwest,SD,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),16040,56.8685,40.9105,42.8164,0.941147
+Tennessee,South,TN,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),127146,59.9255,43.6884,48.0364,0.946691
+Texas,South,TX,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),273232,66.711,49.3322,50.348,0.941855
+Utah,West,UT,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),33898,60.0244,43.7417,42.994,0.878901
+Virginia,South,VA,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),138222,65.8743,48.5444,48.2516,0.956809
+Vermont,Northeast,VT,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),4186,48.1741,34.918,36.359,0.905877
+Washington,West,WA,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),52415,65.6914,48.1436,46.3684,0.887055
+Wisconsin,Midwest,WI,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),52140,62.1851,45.2429,48.7073,0.891465
+West Virginia,South,WV,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),21052,60.2386,42.881,44.9854,0.948508
+Wyoming,West,WY,Large joint injection or drainage,Minor procedures,20610,Non-facility (office and other),9501,64.2588,45.8286,46.3591,0.94148
+Alaska,West,AK,Chest X-ray (2 views),Imaging,71046,Facility,7285,13.1554,9.30068,7.18281,0.995882
+Alabama,South,AL,Chest X-ray (2 views),Imaging,71046,Facility,48200,9.75083,7.02572,7.32947,0.994938
+Arkansas,South,AR,Chest X-ray (2 views),Imaging,71046,Facility,32631,9.61965,6.99863,7.42035,0.997303
+Arizona,West,AZ,Chest X-ray (2 views),Imaging,71046,Facility,40606,10.0745,7.25989,7.30929,0.981308
+California,West,CA,Chest X-ray (2 views),Imaging,71046,Facility,258741,10.9309,7.89886,7.34655,0.980734
+Colorado,West,CO,Chest X-ray (2 views),Imaging,71046,Facility,50599,10.4649,7.57943,7.33516,0.99249
+Connecticut,Northeast,CT,Chest X-ray (2 views),Imaging,71046,Facility,45420,10.6118,7.81179,7.44513,0.995244
+District of Columbia,South,DC,Chest X-ray (2 views),Imaging,71046,Facility,9321,10.8531,8.05425,7.52262,0.986589
+Delaware,South,DE,Chest X-ray (2 views),Imaging,71046,Facility,15762,10.2402,7.85631,7.76162,0.996066
+Florida,South,FL,Chest X-ray (2 views),Imaging,71046,Facility,151015,10.2446,7.55198,7.45834,0.991637
+Georgia,South,GA,Chest X-ray (2 views),Imaging,71046,Facility,80024,10.0857,7.31178,7.34073,0.996264
+Hawaii,West,HI,Chest X-ray (2 views),Imaging,71046,Facility,11920,10.3491,7.50887,7.34407,0.974245
+Iowa,Midwest,IA,Chest X-ray (2 views),Imaging,71046,Facility,52660,9.87961,7.19544,7.39524,0.99736
+Idaho,West,ID,Chest X-ray (2 views),Imaging,71046,Facility,18220,9.92336,7.04447,7.2143,0.997914
+Illinois,Midwest,IL,Chest X-ray (2 views),Imaging,71046,Facility,177492,10.3034,7.49248,7.36596,0.995538
+Indiana,Midwest,IN,Chest X-ray (2 views),Imaging,71046,Facility,69296,9.84474,7.13481,7.36888,0.99492
+Kansas,Midwest,KS,Chest X-ray (2 views),Imaging,71046,Facility,37859,9.71118,7.08069,7.43177,0.998177
+Kentucky,South,KY,Chest X-ray (2 views),Imaging,71046,Facility,33659,9.88852,7.21117,7.39454,0.992097
+Louisiana,South,LA,Chest X-ray (2 views),Imaging,71046,Facility,57198,9.87357,7.12044,7.33378,0.996031
+Massachusetts,Northeast,MA,Chest X-ray (2 views),Imaging,71046,Facility,171068,10.653,7.76016,7.37273,0.997346
+Maryland,South,MD,Chest X-ray (2 views),Imaging,71046,Facility,103551,10.4655,7.72194,7.51284,0.996292
+Maine,Northeast,ME,Chest X-ray (2 views),Imaging,71046,Facility,23548,10.1951,7.17733,7.10066,0.998684
+Michigan,Midwest,MI,Chest X-ray (2 views),Imaging,71046,Facility,132919,10.1551,7.37606,7.36344,0.994568
+Minnesota,Midwest,MN,Chest X-ray (2 views),Imaging,71046,Facility,122105,10.192,7.3906,7.34272,0.993882
+Missouri,Midwest,MO,Chest X-ray (2 views),Imaging,71046,Facility,99612,9.94976,7.35895,7.50177,0.995513
+Mississippi,South,MS,Chest X-ray (2 views),Imaging,71046,Facility,36557,9.82864,7.17397,7.39152,0.996663
+Montana,West,MT,Chest X-ray (2 views),Imaging,71046,Facility,12540,10.0982,7.2376,7.26824,0.994817
+North Carolina,South,NC,Chest X-ray (2 views),Imaging,71046,Facility,126229,9.9027,7.21481,7.39654,0.99573
+North Dakota,Midwest,ND,Chest X-ray (2 views),Imaging,71046,Facility,10879,9.98156,6.987,7.11448,0.996507
+Nebraska,Midwest,NE,Chest X-ray (2 views),Imaging,71046,Facility,34630,9.73068,7.15812,7.48753,0.998729
+New Hampshire,Northeast,NH,Chest X-ray (2 views),Imaging,71046,Facility,31210,10.2463,7.34554,7.26087,0.997052
+New Jersey,Northeast,NJ,Chest X-ray (2 views),Imaging,71046,Facility,97900,10.8708,8.03518,7.47234,0.993197
+New Mexico,West,NM,Chest X-ray (2 views),Imaging,71046,Facility,13807,10.1071,7.27917,7.27249,0.988774
+Nevada,West,NV,Chest X-ray (2 views),Imaging,71046,Facility,17618,10.0715,7.3671,7.44832,0.992451
+New York,Northeast,NY,Chest X-ray (2 views),Imaging,71046,Facility,185882,10.8712,7.95628,7.38699,0.993157
+Ohio,Midwest,OH,Chest X-ray (2 views),Imaging,71046,Facility,126844,10.0305,7.19868,7.2771,0.991982
+Oklahoma,South,OK,Chest X-ray (2 views),Imaging,71046,Facility,47453,9.8745,7.1798,7.37524,0.994226
+Oregon,West,OR,Chest X-ray (2 views),Imaging,71046,Facility,38215,10.1544,7.25459,7.24282,0.988512
+Pennsylvania,Northeast,PA,Chest X-ray (2 views),Imaging,71046,Facility,169085,10.3018,7.49463,7.40248,0.994606
+Rhode Island,Northeast,RI,Chest X-ray (2 views),Imaging,71046,Facility,24029,10.5324,7.56484,7.23865,0.996712
+South Carolina,South,SC,Chest X-ray (2 views),Imaging,71046,Facility,50080,9.87529,7.14466,7.34661,0.996665
+South Dakota,Midwest,SD,Chest X-ray (2 views),Imaging,71046,Facility,13849,9.97017,7.02546,7.15118,0.993429
+Tennessee,South,TN,Chest X-ray (2 views),Imaging,71046,Facility,70793,9.74651,7.02669,7.34377,0.993432
+Texas,South,TX,Chest X-ray (2 views),Imaging,71046,Facility,201459,10.1205,7.40864,7.47366,0.98904
+Utah,West,UT,Chest X-ray (2 views),Imaging,71046,Facility,16012,9.91155,7.17054,7.35872,0.987947
+Virginia,South,VA,Chest X-ray (2 views),Imaging,71046,Facility,97057,10.1308,7.41914,7.42057,0.994787
+Vermont,Northeast,VT,Chest X-ray (2 views),Imaging,71046,Facility,12180,9.98986,6.99742,7.11647,0.998522
+Washington,West,WA,Chest X-ray (2 views),Imaging,71046,Facility,69823,10.4714,7.50944,7.29786,0.990691
+Wisconsin,Midwest,WI,Chest X-ray (2 views),Imaging,71046,Facility,69015,9.92907,7.12877,7.29321,0.994277
+West Virginia,South,WV,Chest X-ray (2 views),Imaging,71046,Facility,29897,9.89508,6.85526,7.0543,0.998294
+Wyoming,West,WY,Chest X-ray (2 views),Imaging,71046,Facility,5057,10.0253,7.02276,7.11611,0.997825
+Alaska,West,AK,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),6885,25.3033,17.209,14.9568,0.888308
+Alabama,South,AL,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),74519,24.3437,17.0407,19.6636,0.932178
+Arkansas,South,AR,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),67221,18.28,12.7322,14.7466,0.953184
+Arizona,West,AZ,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),63823,27.6899,19.1519,19.6533,0.944675
+California,West,CA,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),278798,30.8334,21.2877,18.6853,0.950495
+Colorado,West,CO,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),29626,24.9938,17.111,16.4387,0.880814
+Connecticut,Northeast,CT,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),26353,22.0385,15.9354,14.7411,0.901529
+District of Columbia,South,DC,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),5201,29.1399,20.7269,18.584,0.944818
+Delaware,South,DE,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),11917,21.0393,14.3097,14.0375,0.953008
+Florida,South,FL,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),222934,26.6403,18.9672,19.2316,0.952394
+Georgia,South,GA,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),101901,22.5457,15.5385,16.4451,0.929795
+Hawaii,West,HI,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),9945,21.6538,14.5016,13.8423,0.969532
+Iowa,Midwest,IA,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),36920,19.6537,13.6963,14.8648,0.927709
+Idaho,West,ID,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),10092,17.8423,12.1427,12.8033,0.817281
+Illinois,Midwest,IL,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),125912,19.709,13.8104,13.6804,0.964809
+Indiana,Midwest,IN,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),39461,19.3092,13.283,14.0874,0.89088
+Kansas,Midwest,KS,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),41674,20.8263,14.6111,15.9384,0.916951
+Kentucky,South,KY,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),34273,20.8822,14.1852,15.2864,0.866513
+Louisiana,South,LA,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),39587,21.9972,15.3784,17.2006,0.92447
+Massachusetts,Northeast,MA,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),77625,21.3772,14.738,13.5347,0.961765
+Maryland,South,MD,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),221779,21.2222,15.2353,14.8673,0.989954
+Maine,Northeast,ME,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),7729,15.6718,10.5034,10.4711,0.892612
+Michigan,Midwest,MI,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),58541,22.5209,15.6559,16.0482,0.905365
+Minnesota,Midwest,MN,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),72230,23.0692,15.8362,15.4724,0.893936
+Missouri,Midwest,MO,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),79568,17.7988,12.7114,13.537,0.938581
+Mississippi,South,MS,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),56827,19.905,14.0348,16.1363,0.956676
+Montana,West,MT,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),5851,19.7086,13.3119,12.8348,0.852675
+North Carolina,South,NC,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),132223,19.8968,13.8001,14.5578,0.914425
+North Dakota,Midwest,ND,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),7614,17.5543,11.6193,11.5291,0.922511
+Nebraska,Midwest,NE,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),30334,20.6006,14.3223,15.3912,0.905716
+New Hampshire,Northeast,NH,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),13112,20.6066,14.1409,13.6442,0.933038
+New Jersey,Northeast,NJ,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),82887,30.6901,21.6898,19.3853,0.955506
+New Mexico,West,NM,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),8452,22.8347,15.3903,16.4796,0.87849
+Nevada,West,NV,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),23672,25.7162,17.6269,17.7038,0.946815
+New York,Northeast,NY,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),196514,27.8002,19.8814,17.53,0.962664
+Ohio,Midwest,OH,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),105638,16.4278,11.8888,12.2484,0.944755
+Oklahoma,South,OK,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),47639,20.4167,14.2543,15.8309,0.887907
+Oregon,West,OR,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),21164,22.0943,14.913,14.6483,0.863211
+Pennsylvania,Northeast,PA,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),104522,19.3306,13.4933,13.5946,0.959415
+Rhode Island,Northeast,RI,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),13495,26.2017,18.0871,17.2631,0.978659
+South Carolina,South,SC,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),60504,20.6855,14.4298,15.5166,0.925807
+South Dakota,Midwest,SD,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),13987,16.8387,11.6954,11.5573,0.930578
+Tennessee,South,TN,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),119781,22.0007,15.2635,16.9127,0.936292
+Texas,South,TX,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),216444,24.1145,16.8479,17.359,0.925205
+Utah,West,UT,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),16846,20.8633,14.0413,14.8517,0.827021
+Virginia,South,VA,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),88009,23.1797,16.0948,16.034,0.941563
+Vermont,Northeast,VT,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),2539,20.3039,13.1446,13.2007,0.860181
+Washington,West,WA,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),64445,20.9189,14.1175,13.4816,0.928497
+Wisconsin,Midwest,WI,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),51959,20.8395,13.7614,14.4888,0.90685
+West Virginia,South,WV,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),11682,17.9834,11.9778,12.7151,0.886663
+Wyoming,West,WY,Chest X-ray (2 views),Imaging,71046,Non-facility (office and other),5150,23.2094,15.82,15.9404,0.891262
+Alaska,West,AK,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),11744,146.801,90.8832,75.3907,0.991655
+Alabama,South,AL,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),71608,112.228,73.9386,83.2561,0.991844
+Arkansas,South,AR,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),92918,112.071,72.7471,82.1452,0.996599
+Arizona,West,AZ,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),179663,121.699,80.7073,81.9572,0.996349
+California,West,CA,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),853259,139.45,96.8685,85.0813,0.994557
+Colorado,West,CO,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),117914,125.694,82.4016,79.0565,0.991816
+Connecticut,Northeast,CT,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),116870,131.965,89.2004,83.017,0.996903
+District of Columbia,South,DC,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),13582,134.696,91.5111,83.5413,0.992196
+Delaware,South,DE,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),37399,123.968,81.692,81.1688,0.996016
+Florida,South,FL,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),703982,122.461,84.0962,84.4519,0.996416
+Georgia,South,GA,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),211130,119.283,79.4213,82.6062,0.994515
+Hawaii,West,HI,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),55430,132.738,84.7861,78.6482,0.996211
+Iowa,Midwest,IA,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),130197,115.692,72.9387,79.0343,0.997903
+Idaho,West,ID,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),49426,116.05,72.8676,78.9882,0.996682
+Illinois,Midwest,IL,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),401326,123.102,82.314,82.111,0.995914
+Indiana,Midwest,IN,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),124494,115.74,73.9071,80.2944,0.992112
+Kansas,Midwest,KS,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),133761,115.461,72.6939,78.5153,0.997907
+Kentucky,South,KY,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),74997,114.708,75.8655,82.8735,0.991626
+Louisiana,South,LA,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),140399,114.2,76.0341,82.6757,0.997194
+Massachusetts,Northeast,MA,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),349900,131.788,87.5019,80.8485,0.997351
+Maryland,South,MD,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),276979,132.495,89.9498,83.4651,0.99735
+Maine,Northeast,ME,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),45820,119.441,75.2058,76.7293,0.997621
+Michigan,Midwest,MI,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),196285,118.05,78.0773,80.9715,0.992964
+Minnesota,Midwest,MN,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),122337,123.365,78.2723,77.4516,0.994679
+Missouri,Midwest,MO,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),165321,117.499,76.9852,81.683,0.99533
+Mississippi,South,MS,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),104362,111.61,73.255,82.9539,0.997403
+Montana,West,MT,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),48222,123.952,76.786,76.2753,0.998507
+North Carolina,South,NC,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),185826,117.975,77.2124,81.6385,0.993284
+North Dakota,Midwest,ND,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),35612,117.19,74.0843,74.6546,0.99795
+Nebraska,Midwest,NE,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),72248,114.216,71.7278,78.4829,0.996401
+New Hampshire,Northeast,NH,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),56836,124.68,79.2116,77.685,0.997414
+New Jersey,Northeast,NJ,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),403653,137.469,96.6851,86.1476,0.997847
+New Mexico,West,NM,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),46162,115.718,73.3328,79.1087,0.996014
+Nevada,West,NV,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),54141,122.678,80.4617,80.947,0.995253
+New York,Northeast,NY,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),668194,135.623,94.5707,85.2805,0.99691
+Ohio,Midwest,OH,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),233041,113.395,72.7705,78.3328,0.994031
+Oklahoma,South,OK,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),117382,114.348,75.5574,81.7835,0.995459
+Oregon,West,OR,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),91464,124.852,80.3071,78.7463,0.993342
+Pennsylvania,Northeast,PA,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),384115,121.451,80.3443,81.3969,0.995655
+Rhode Island,Northeast,RI,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),35111,124.969,82.3708,81.3084,0.995642
+South Carolina,South,SC,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),166569,117.736,76.9655,81.485,0.997581
+South Dakota,Midwest,SD,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),42570,121.42,77.3841,78.5312,0.998121
+Tennessee,South,TN,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),204660,115.629,76.2731,82.5005,0.995417
+Texas,South,TX,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),676467,121.697,82.3017,83.1126,0.994721
+Utah,West,UT,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),66903,115.425,73.347,77.2262,0.993498
+Virginia,South,VA,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),337306,125.361,82.9507,81.3156,0.996763
+Vermont,Northeast,VT,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),26285,122.287,74.4652,75.5868,0.998326
+Washington,West,WA,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),150708,130.03,84.3239,79.7487,0.991912
+Wisconsin,Midwest,WI,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),116592,115.978,72.3078,76.4675,0.993645
+West Virginia,South,WV,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),39527,113.628,72.4597,79.9391,0.995775
+Wyoming,West,WY,Full eye exam (established patient),Eye care,92014,Non-facility (office and other),23688,123.085,75.9917,76.4257,0.998185
+Alaska,West,AK,Heart ultrasound,Imaging,93306,Facility,7993,89.9576,67.1676,48.2272,0.981108
+Alabama,South,AL,Heart ultrasound,Imaging,93306,Facility,54581,63.6354,48.3,49.6128,0.996684
+Arkansas,South,AR,Heart ultrasound,Imaging,93306,Facility,55454,63.3484,47.1621,48.7462,0.998648
+Arizona,West,AZ,Heart ultrasound,Imaging,93306,Facility,61749,65.5054,49.4035,49.2477,0.995417
+California,West,CA,Heart ultrasound,Imaging,93306,Facility,343302,70.6621,54.1546,50.012,0.995398
+Colorado,West,CO,Heart ultrasound,Imaging,93306,Facility,50685,67.3952,50.0809,48.4694,0.995541
+Connecticut,Northeast,CT,Heart ultrasound,Imaging,93306,Facility,34521,69.532,52.9115,49.5194,0.996958
+District of Columbia,South,DC,Heart ultrasound,Imaging,93306,Facility,10291,71.1887,54.2243,49.5036,0.995044
+Delaware,South,DE,Heart ultrasound,Imaging,93306,Facility,11512,66.2459,50.4584,49.7748,0.998784
+Florida,South,FL,Heart ultrasound,Imaging,93306,Facility,267748,66.6396,51.0855,49.9737,0.997221
+Georgia,South,GA,Heart ultrasound,Imaging,93306,Facility,111730,65.5919,49.3804,49.1126,0.996429
+Hawaii,West,HI,Heart ultrasound,Imaging,93306,Facility,9594,66.8208,49.3171,48.4694,0.992704
+Iowa,Midwest,IA,Heart ultrasound,Imaging,93306,Facility,37567,63.6939,47.5284,48.9013,0.996513
+Idaho,West,ID,Heart ultrasound,Imaging,93306,Facility,17707,63.6325,46.5847,48.0432,0.998814
+Illinois,Midwest,IL,Heart ultrasound,Imaging,93306,Facility,190727,67.6198,51.3146,49.4481,0.997918
+Indiana,Midwest,IN,Heart ultrasound,Imaging,93306,Facility,112137,63.9224,47.7511,48.9501,0.997699
+Kansas,Midwest,KS,Heart ultrasound,Imaging,93306,Facility,48741,63.9239,48.225,49.3675,0.998933
+Kentucky,South,KY,Heart ultrasound,Imaging,93306,Facility,68238,65.4401,49.3359,49.0035,0.99811
+Louisiana,South,LA,Heart ultrasound,Imaging,93306,Facility,44272,64.4399,48.9164,49.6185,0.994059
+Massachusetts,Northeast,MA,Heart ultrasound,Imaging,93306,Facility,121006,69.4739,51.9915,48.8458,0.998314
+Maryland,South,MD,Heart ultrasound,Imaging,93306,Facility,64641,68.7231,52.7891,50.1683,0.997169
+Maine,Northeast,ME,Heart ultrasound,Imaging,93306,Facility,19184,66.5346,50.1122,48.8866,0.997654
+Michigan,Midwest,MI,Heart ultrasound,Imaging,93306,Facility,108587,66.6078,50.3068,49.2392,0.996703
+Minnesota,Midwest,MN,Heart ultrasound,Imaging,93306,Facility,66266,66.1439,47.8651,47.1464,0.997993
+Missouri,Midwest,MO,Heart ultrasound,Imaging,93306,Facility,96730,64.6662,48.2204,48.7523,0.998005
+Mississippi,South,MS,Heart ultrasound,Imaging,93306,Facility,37377,63.9915,48.7118,49.6518,0.997111
+Montana,West,MT,Heart ultrasound,Imaging,93306,Facility,16465,66.4632,49.0767,48.2165,0.996295
+North Carolina,South,NC,Heart ultrasound,Imaging,93306,Facility,98424,64.9828,49.3022,49.5191,0.996932
+North Dakota,Midwest,ND,Heart ultrasound,Imaging,93306,Facility,18486,65.1666,48.9351,49.1127,0.999243
+Nebraska,Midwest,NE,Heart ultrasound,Imaging,93306,Facility,32519,63.511,47.7464,49.2642,0.99671
+New Hampshire,Northeast,NH,Heart ultrasound,Imaging,93306,Facility,32486,67.1011,49.8309,48.3971,0.999107
+New Jersey,Northeast,NJ,Heart ultrasound,Imaging,93306,Facility,109071,71.6029,55.2236,50.2048,0.995865
+New Mexico,West,NM,Heart ultrasound,Imaging,93306,Facility,22120,65.4482,48.9209,48.7456,0.997604
+Nevada,West,NV,Heart ultrasound,Imaging,93306,Facility,28719,65.6447,49.6243,49.4517,0.996448
+New York,Northeast,NY,Heart ultrasound,Imaging,93306,Facility,220231,71.712,54.6132,49.554,0.99679
+Ohio,Midwest,OH,Heart ultrasound,Imaging,93306,Facility,145401,64.984,48.553,48.8067,0.997662
+Oklahoma,South,OK,Heart ultrasound,Imaging,93306,Facility,67468,64.3032,47.7056,48.4972,0.997821
+Oregon,West,OR,Heart ultrasound,Imaging,93306,Facility,46352,67.3507,50.4869,48.7301,0.997195
+Pennsylvania,Northeast,PA,Heart ultrasound,Imaging,93306,Facility,195186,66.2536,49.3719,48.6699,0.997582
+Rhode Island,Northeast,RI,Heart ultrasound,Imaging,93306,Facility,9226,66.8962,51.1086,49.9258,0.996857
+South Carolina,South,SC,Heart ultrasound,Imaging,93306,Facility,79275,64.8236,49.0424,49.3601,0.99831
+South Dakota,Midwest,SD,Heart ultrasound,Imaging,93306,Facility,24315,64.7442,48.0751,48.6218,0.999465
+Tennessee,South,TN,Heart ultrasound,Imaging,93306,Facility,97519,64.1604,48.4561,49.3201,0.998031
+Texas,South,TX,Heart ultrasound,Imaging,93306,Facility,235599,65.9255,50.2691,49.7667,0.995849
+Utah,West,UT,Heart ultrasound,Imaging,93306,Facility,24848,64.9633,48.858,49.1829,0.995815
+Virginia,South,VA,Heart ultrasound,Imaging,93306,Facility,104237,66.789,50.2902,49.0912,0.997554
+Vermont,Northeast,VT,Heart ultrasound,Imaging,93306,Facility,8520,65.0505,47.6447,47.9466,0.996714
+Washington,West,WA,Heart ultrasound,Imaging,93306,Facility,82331,67.9251,50.1646,48.3071,0.996308
+Wisconsin,Midwest,WI,Heart ultrasound,Imaging,93306,Facility,66297,64.6743,47.7405,48.2812,0.997768
+West Virginia,South,WV,Heart ultrasound,Imaging,93306,Facility,20497,65.6136,49.9522,49.5388,0.993462
+Wyoming,West,WY,Heart ultrasound,Imaging,93306,Facility,3227,68.267,52.6164,49.8558,0.993183
+Alaska,West,AK,Heart ultrasound,Imaging,93306,Non-facility (office and other),4850,220.307,160.292,134.279,0.97134
+Alabama,South,AL,Heart ultrasound,Imaging,93306,Non-facility (office and other),47046,154.053,112.811,126.573,0.975131
+Arkansas,South,AR,Heart ultrasound,Imaging,93306,Non-facility (office and other),29206,111.303,81.7574,89.5058,0.984832
+Arizona,West,AZ,Heart ultrasound,Imaging,93306,Non-facility (office and other),105312,181.298,134.171,136.445,0.992679
+California,West,CA,Heart ultrasound,Imaging,93306,Non-facility (office and other),433700,207.274,155.276,134.412,0.99308
+Colorado,West,CO,Heart ultrasound,Imaging,93306,Non-facility (office and other),18643,152.884,113.058,108.195,0.970659
+Connecticut,Northeast,CT,Heart ultrasound,Imaging,93306,Non-facility (office and other),33817,151.13,112.412,102.424,0.986841
+District of Columbia,South,DC,Heart ultrasound,Imaging,93306,Non-facility (office and other),10645,213.502,161.432,139.798,0.996242
+Delaware,South,DE,Heart ultrasound,Imaging,93306,Non-facility (office and other),21472,167.334,122.193,122.809,0.999022
+Florida,South,FL,Heart ultrasound,Imaging,93306,Non-facility (office and other),317288,175.833,130.977,131.967,0.988972
+Georgia,South,GA,Heart ultrasound,Imaging,93306,Non-facility (office and other),73300,160.866,118.782,124.236,0.976221
+Hawaii,West,HI,Heart ultrasound,Imaging,93306,Non-facility (office and other),5878,205.496,151.243,138.666,0.985199
+Iowa,Midwest,IA,Heart ultrasound,Imaging,93306,Non-facility (office and other),18030,125.302,91.2983,97.2961,0.987521
+Idaho,West,ID,Heart ultrasound,Imaging,93306,Non-facility (office and other),4759,112.643,81.102,86.5714,0.978357
+Illinois,Midwest,IL,Heart ultrasound,Imaging,93306,Non-facility (office and other),84738,165.234,121.877,119.371,0.988931
+Indiana,Midwest,IN,Heart ultrasound,Imaging,93306,Non-facility (office and other),16513,136.022,99.7488,106.305,0.962454
+Kansas,Midwest,KS,Heart ultrasound,Imaging,93306,Non-facility (office and other),28100,142.142,104.548,112.789,0.982278
+Kentucky,South,KY,Heart ultrasound,Imaging,93306,Non-facility (office and other),15044,151.742,111.956,119.954,0.970952
+Louisiana,South,LA,Heart ultrasound,Imaging,93306,Non-facility (office and other),52044,162.304,118.893,130.539,0.991123
+Massachusetts,Northeast,MA,Heart ultrasound,Imaging,93306,Non-facility (office and other),63234,173.41,127.306,116.044,0.995335
+Maryland,South,MD,Heart ultrasound,Imaging,93306,Non-facility (office and other),108206,196.187,146.265,135.052,0.994224
+Maine,Northeast,ME,Heart ultrasound,Imaging,93306,Non-facility (office and other),1878,123.852,91.2218,87.5399,0.953142
+Michigan,Midwest,MI,Heart ultrasound,Imaging,93306,Non-facility (office and other),55980,147.214,108.954,109.63,0.980136
+Minnesota,Midwest,MN,Heart ultrasound,Imaging,93306,Non-facility (office and other),14516,159.441,114.909,112.479,0.942133
+Missouri,Midwest,MO,Heart ultrasound,Imaging,93306,Non-facility (office and other),22695,125.116,91.1772,96.4011,0.978718
+Mississippi,South,MS,Heart ultrasound,Imaging,93306,Non-facility (office and other),34524,148.768,109.745,122.228,0.991629
+Montana,West,MT,Heart ultrasound,Imaging,93306,Non-facility (office and other),3933,151.353,111.527,109.728,0.977117
+North Carolina,South,NC,Heart ultrasound,Imaging,93306,Non-facility (office and other),95898,134.871,99.1338,104.211,0.978488
+North Dakota,Midwest,ND,Heart ultrasound,Imaging,93306,Non-facility (office and other),3107,106.307,77.0814,76.3608,0.870615
+Nebraska,Midwest,NE,Heart ultrasound,Imaging,93306,Non-facility (office and other),9661,161.217,119.207,129.771,0.9823
+New Hampshire,Northeast,NH,Heart ultrasound,Imaging,93306,Non-facility (office and other),3995,94.4492,69.3102,66.5243,0.955945
+New Jersey,Northeast,NJ,Heart ultrasound,Imaging,93306,Non-facility (office and other),147979,178.31,133.802,118.865,0.994959
+New Mexico,West,NM,Heart ultrasound,Imaging,93306,Non-facility (office and other),4659,163.601,119.373,128.629,0.97918
+Nevada,West,NV,Heart ultrasound,Imaging,93306,Non-facility (office and other),32601,168.996,124.845,126.461,0.987362
+New York,Northeast,NY,Heart ultrasound,Imaging,93306,Non-facility (office and other),316233,197.743,149.043,129.714,0.995412
+Ohio,Midwest,OH,Heart ultrasound,Imaging,93306,Non-facility (office and other),48000,112.636,82.1401,86.4053,0.976458
+Oklahoma,South,OK,Heart ultrasound,Imaging,93306,Non-facility (office and other),24063,128.051,92.8595,100.832,0.985912
+Oregon,West,OR,Heart ultrasound,Imaging,93306,Non-facility (office and other),9972,175.384,126.758,123.947,0.937425
+Pennsylvania,Northeast,PA,Heart ultrasound,Imaging,93306,Non-facility (office and other),102431,161.941,119.472,115.262,0.991282
+Rhode Island,Northeast,RI,Heart ultrasound,Imaging,93306,Non-facility (office and other),8416,153.863,113.083,107.909,0.992277
+South Carolina,South,SC,Heart ultrasound,Imaging,93306,Non-facility (office and other),57380,155.563,115.535,122.405,0.985204
+South Dakota,Midwest,SD,Heart ultrasound,Imaging,93306,Non-facility (office and other),3009,96.096,70.9647,71.7435,0.926554
+Tennessee,South,TN,Heart ultrasound,Imaging,93306,Non-facility (office and other),46954,134.157,99.0146,106.595,0.962793
+Texas,South,TX,Heart ultrasound,Imaging,93306,Non-facility (office and other),247619,172.139,128.041,130.697,0.986843
+Utah,West,UT,Heart ultrasound,Imaging,93306,Non-facility (office and other),8413,166.07,123.414,127.974,0.982052
+Virginia,South,VA,Heart ultrasound,Imaging,93306,Non-facility (office and other),80654,156.004,115.319,112.578,0.990515
+Vermont,Northeast,VT,Heart ultrasound,Imaging,93306,Non-facility (office and other),2006,93.7193,66.6662,68.3426,0.994018
+Washington,West,WA,Heart ultrasound,Imaging,93306,Non-facility (office and other),29747,163.66,118.42,113.134,0.971392
+Wisconsin,Midwest,WI,Heart ultrasound,Imaging,93306,Non-facility (office and other),19880,151.968,109.508,113.207,0.966298
+West Virginia,South,WV,Heart ultrasound,Imaging,93306,Non-facility (office and other),6906,129.99,95.8246,105.132,0.974515
+Wyoming,West,WY,Heart ultrasound,Imaging,93306,Non-facility (office and other),5401,176.47,133.941,129.362,0.983151
+Alaska,West,AK,Physical therapy exercise,Therapy,97110,Non-facility (office and other),152739,29.736,22.7796,17.6007,0.982925
+Alabama,South,AL,Physical therapy exercise,Therapy,97110,Non-facility (office and other),792870,20.6061,15.8164,16.8406,0.986189
+Arkansas,South,AR,Physical therapy exercise,Therapy,97110,Non-facility (office and other),820122,20.9685,16.1207,17.2213,0.988437
+Arizona,West,AZ,Physical therapy exercise,Therapy,97110,Non-facility (office and other),1.58615e+06,22.0144,16.8857,17.0921,0.988174
+California,West,CA,Physical therapy exercise,Therapy,97110,Non-facility (office and other),6.04326e+06,24.5428,18.8526,17.5079,0.984462
+Colorado,West,CO,Physical therapy exercise,Therapy,97110,Non-facility (office and other),864142,23.1668,17.6767,17.4542,0.963382
+Connecticut,Northeast,CT,Physical therapy exercise,Therapy,97110,Non-facility (office and other),660131,23.9374,18.5027,17.6255,0.977198
+District of Columbia,South,DC,Physical therapy exercise,Therapy,97110,Non-facility (office and other),88017,24.3203,18.9128,17.4414,0.952214
+Delaware,South,DE,Physical therapy exercise,Therapy,97110,Non-facility (office and other),492771,22.1056,17.0502,16.9288,0.994036
+Florida,South,FL,Physical therapy exercise,Therapy,97110,Non-facility (office and other),4.6689e+06,22.0401,16.8988,16.8681,0.982585
+Georgia,South,GA,Physical therapy exercise,Therapy,97110,Non-facility (office and other),1.46255e+06,21.8,16.7616,17.1839,0.978605
+Hawaii,West,HI,Physical therapy exercise,Therapy,97110,Non-facility (office and other),278962,23.8504,18.2915,17.7857,0.974319
+Iowa,Midwest,IA,Physical therapy exercise,Therapy,97110,Non-facility (office and other),615227,21.4905,16.4609,17.0844,0.986813
+Idaho,West,ID,Physical therapy exercise,Therapy,97110,Non-facility (office and other),385134,21.7888,16.6608,17.4193,0.975562
+Illinois,Midwest,IL,Physical therapy exercise,Therapy,97110,Non-facility (office and other),2.93602e+06,22.3253,17.1848,16.9847,0.980524
+Indiana,Midwest,IN,Physical therapy exercise,Therapy,97110,Non-facility (office and other),906256,21.3516,16.3627,16.8793,0.981291
+Kansas,Midwest,KS,Physical therapy exercise,Therapy,97110,Non-facility (office and other),572789,21.5386,16.4836,17.2889,0.988303
+Kentucky,South,KY,Physical therapy exercise,Therapy,97110,Non-facility (office and other),600014,21.1054,16.1389,16.929,0.982
+Louisiana,South,LA,Physical therapy exercise,Therapy,97110,Non-facility (office and other),1.18842e+06,21.5723,16.6445,17.4733,0.985543
+Massachusetts,Northeast,MA,Physical therapy exercise,Therapy,97110,Non-facility (office and other),1.52174e+06,23.9556,18.3699,17.481,0.983803
+Maryland,South,MD,Physical therapy exercise,Therapy,97110,Non-facility (office and other),1.7378e+06,23.1895,17.8945,17.0813,0.986639
+Maine,Northeast,ME,Physical therapy exercise,Therapy,97110,Non-facility (office and other),190050,22.4502,17.1831,17.4732,0.964683
+Michigan,Midwest,MI,Physical therapy exercise,Therapy,97110,Non-facility (office and other),1.37299e+06,21.906,16.9253,17.0474,0.961695
+Minnesota,Midwest,MN,Physical therapy exercise,Therapy,97110,Non-facility (office and other),562155,23.1085,17.5462,17.6072,0.96837
+Missouri,Midwest,MO,Physical therapy exercise,Therapy,97110,Non-facility (office and other),801034,21.46,16.4733,17.0171,0.985068
+Mississippi,South,MS,Physical therapy exercise,Therapy,97110,Non-facility (office and other),912980,20.6901,15.8885,16.9284,0.992722
+Montana,West,MT,Physical therapy exercise,Therapy,97110,Non-facility (office and other),290739,23.1149,17.6041,17.7055,0.979225
+North Carolina,South,NC,Physical therapy exercise,Therapy,97110,Non-facility (office and other),1.6898e+06,21.7956,16.6773,17.1171,0.97991
+North Dakota,Midwest,ND,Physical therapy exercise,Therapy,97110,Non-facility (office and other),135180,23.2304,17.7607,17.9257,0.966297
+Nebraska,Midwest,NE,Physical therapy exercise,Therapy,97110,Non-facility (office and other),602656,21.5553,16.5599,17.1506,0.98422
+New Hampshire,Northeast,NH,Physical therapy exercise,Therapy,97110,Non-facility (office and other),226095,23.1465,17.7126,17.5827,0.976815
+New Jersey,Northeast,NJ,Physical therapy exercise,Therapy,97110,Non-facility (office and other),4.8968e+06,24.4076,19.0302,17.6134,0.986391
+New Mexico,West,NM,Physical therapy exercise,Therapy,97110,Non-facility (office and other),324117,21.3042,16.1738,16.9393,0.991593
+Nevada,West,NV,Physical therapy exercise,Therapy,97110,Non-facility (office and other),650325,22.7957,17.5462,17.637,0.988853
+New York,Northeast,NY,Physical therapy exercise,Therapy,97110,Non-facility (office and other),6.80724e+06,24.5366,19.0676,17.5639,0.9798
+Ohio,Midwest,OH,Physical therapy exercise,Therapy,97110,Non-facility (office and other),1.29766e+06,21.405,16.3974,16.8735,0.980644
+Oklahoma,South,OK,Physical therapy exercise,Therapy,97110,Non-facility (office and other),582658,20.9896,16.0219,16.8989,0.990449
+Oregon,West,OR,Physical therapy exercise,Therapy,97110,Non-facility (office and other),466431,22.7248,17.2618,17.3171,0.964904
+Pennsylvania,Northeast,PA,Physical therapy exercise,Therapy,97110,Non-facility (office and other),2.80113e+06,22.486,17.3934,17.2805,0.982264
+Rhode Island,Northeast,RI,Physical therapy exercise,Therapy,97110,Non-facility (office and other),270236,23.1368,17.7152,17.2353,0.988059
+South Carolina,South,SC,Physical therapy exercise,Therapy,97110,Non-facility (office and other),1.61636e+06,21.4138,16.45,17.0621,0.990712
+South Dakota,Midwest,SD,Physical therapy exercise,Therapy,97110,Non-facility (office and other),247610,22.8453,17.5493,17.7416,0.985388
+Tennessee,South,TN,Physical therapy exercise,Therapy,97110,Non-facility (office and other),1.35924e+06,21.2975,16.3352,17.1358,0.987371
+Texas,South,TX,Physical therapy exercise,Therapy,97110,Non-facility (office and other),2.94156e+06,21.7452,16.6719,16.9822,0.978217
+Utah,West,UT,Physical therapy exercise,Therapy,97110,Non-facility (office and other),529992,22.0602,16.9095,17.3963,0.982602
+Virginia,South,VA,Physical therapy exercise,Therapy,97110,Non-facility (office and other),1.75931e+06,22.5302,17.3095,17.1706,0.985333
+Vermont,Northeast,VT,Physical therapy exercise,Therapy,97110,Non-facility (office and other),120727,23.1937,17.4207,17.5498,0.98437
+Washington,West,WA,Physical therapy exercise,Therapy,97110,Non-facility (office and other),1.07058e+06,23.202,17.6372,17.1617,0.971354
+Wisconsin,Midwest,WI,Physical therapy exercise,Therapy,97110,Non-facility (office and other),617152,22.3823,17.0797,17.4738,0.967496
+West Virginia,South,WV,Physical therapy exercise,Therapy,97110,Non-facility (office and other),285436,20.8577,15.9649,16.7461,0.987728
+Wyoming,West,WY,Physical therapy exercise,Therapy,97110,Non-facility (office and other),339470,22.631,17.3551,17.4764,0.987893
+Alaska,West,AK,New patient visit (moderate complexity),Office visits,99204,Facility,2490,162.168,116.695,90.0676,0.768273
+Alabama,South,AL,New patient visit (moderate complexity),Office visits,99204,Facility,13737,119.386,86.6999,92.6559,0.818301
+Arkansas,South,AR,New patient visit (moderate complexity),Office visits,99204,Facility,16703,118.6,86.2493,93.3692,0.893372
+Arizona,West,AZ,New patient visit (moderate complexity),Office visits,99204,Facility,16490,125.098,92.6166,93.9967,0.731777
+California,West,CA,New patient visit (moderate complexity),Office visits,99204,Facility,97747,135.801,99.7363,93.574,0.845509
+Colorado,West,CO,New patient visit (moderate complexity),Office visits,99204,Facility,16700,126.824,92.912,92.1112,0.727844
+Connecticut,Northeast,CT,New patient visit (moderate complexity),Office visits,99204,Facility,11119,130.223,97.2688,92.4462,0.752226
+District of Columbia,South,DC,New patient visit (moderate complexity),Office visits,99204,Facility,4668,142.091,104.757,93.7371,0.807412
+Delaware,South,DE,New patient visit (moderate complexity),Office visits,99204,Facility,5897,125.945,93.6205,93.8924,0.83144
+Florida,South,FL,New patient visit (moderate complexity),Office visits,99204,Facility,60804,131.077,97.1748,93.5601,0.814552
+Georgia,South,GA,New patient visit (moderate complexity),Office visits,99204,Facility,16644,124.45,91.7254,93.3051,0.742069
+Hawaii,West,HI,New patient visit (moderate complexity),Office visits,99204,Facility,4159,127.164,90.1724,91.0834,0.868478
+Iowa,Midwest,IA,New patient visit (moderate complexity),Office visits,99204,Facility,22898,120.097,87.0555,93.1027,0.869508
+Idaho,West,ID,New patient visit (moderate complexity),Office visits,99204,Facility,15843,119.487,85.3254,90.8434,0.867197
+Illinois,Midwest,IL,New patient visit (moderate complexity),Office visits,99204,Facility,65517,133.215,97.3949,92.522,0.820413
+Indiana,Midwest,IN,New patient visit (moderate complexity),Office visits,99204,Facility,24332,118.793,85.8538,91.0717,0.806387
+Kansas,Midwest,KS,New patient visit (moderate complexity),Office visits,99204,Facility,19104,120.897,88.088,92.8027,0.859715
+Kentucky,South,KY,New patient visit (moderate complexity),Office visits,99204,Facility,20701,122.402,89.6248,92.4644,0.799188
+Louisiana,South,LA,New patient visit (moderate complexity),Office visits,99204,Facility,21250,123.672,90.64,93.7097,0.781271
+Massachusetts,Northeast,MA,New patient visit (moderate complexity),Office visits,99204,Facility,57791,134.417,97.4503,92.6244,0.832119
+Maryland,South,MD,New patient visit (moderate complexity),Office visits,99204,Facility,22229,132.106,98.7576,94.5482,0.769355
+Maine,Northeast,ME,New patient visit (moderate complexity),Office visits,99204,Facility,9189,124.308,88.6524,90.2661,0.817173
+Michigan,Midwest,MI,New patient visit (moderate complexity),Office visits,99204,Facility,43566,128.794,92.5606,91.6377,0.742896
+Minnesota,Midwest,MN,New patient visit (moderate complexity),Office visits,99204,Facility,20969,123.378,89.7233,92.1377,0.717917
+Missouri,Midwest,MO,New patient visit (moderate complexity),Office visits,99204,Facility,40437,123.292,89.2614,92.1318,0.850409
+Mississippi,South,MS,New patient visit (moderate complexity),Office visits,99204,Facility,12069,120.99,88.4095,92.454,0.875217
+Montana,West,MT,New patient visit (moderate complexity),Office visits,99204,Facility,11211,126.288,90.7674,90.9404,0.878423
+North Carolina,South,NC,New patient visit (moderate complexity),Office visits,99204,Facility,30664,120.318,87.4255,91.011,0.808244
+North Dakota,Midwest,ND,New patient visit (moderate complexity),Office visits,99204,Facility,13166,122.249,89.2007,92.4056,0.865791
+Nebraska,Midwest,NE,New patient visit (moderate complexity),Office visits,99204,Facility,13491,119.748,86.3471,92.9625,0.82581
+New Hampshire,Northeast,NH,New patient visit (moderate complexity),Office visits,99204,Facility,15539,125.621,90.564,90.4643,0.885578
+New Jersey,Northeast,NJ,New patient visit (moderate complexity),Office visits,99204,Facility,13754,136.331,103.007,96.2386,0.637705
+New Mexico,West,NM,New patient visit (moderate complexity),Office visits,99204,Facility,13533,124.78,88.3029,88.4094,0.86714
+Nevada,West,NV,New patient visit (moderate complexity),Office visits,99204,Facility,4506,125.922,91.1483,92.6526,0.866622
+New York,Northeast,NY,New patient visit (moderate complexity),Office visits,99204,Facility,47558,135.118,99.7705,93.8864,0.704382
+Ohio,Midwest,OH,New patient visit (moderate complexity),Office visits,99204,Facility,72814,122.644,89.1954,91.7857,0.823015
+Oklahoma,South,OK,New patient visit (moderate complexity),Office visits,99204,Facility,15306,122.205,89.8078,94.1067,0.894616
+Oregon,West,OR,New patient visit (moderate complexity),Office visits,99204,Facility,11338,126.471,91.1108,90.6505,0.778444
+Pennsylvania,Northeast,PA,New patient visit (moderate complexity),Office visits,99204,Facility,63319,128.249,94.0843,93.5895,0.76511
+Rhode Island,Northeast,RI,New patient visit (moderate complexity),Office visits,99204,Facility,3497,130.852,94.6398,92.9325,0.786388
+South Carolina,South,SC,New patient visit (moderate complexity),Office visits,99204,Facility,18133,121.256,88.9527,92.5365,0.83803
+South Dakota,Midwest,SD,New patient visit (moderate complexity),Office visits,99204,Facility,15690,122.137,88.997,92.9002,0.891778
+Tennessee,South,TN,New patient visit (moderate complexity),Office visits,99204,Facility,19562,118.717,87.8825,92.9451,0.804212
+Texas,South,TX,New patient visit (moderate complexity),Office visits,99204,Facility,71965,126.511,92.4416,93.3302,0.830237
+Utah,West,UT,New patient visit (moderate complexity),Office visits,99204,Facility,7152,123.031,89.8344,91.3331,0.758669
+Virginia,South,VA,New patient visit (moderate complexity),Office visits,99204,Facility,36832,126.481,92.2952,92.8858,0.840492
+Vermont,Northeast,VT,New patient visit (moderate complexity),Office visits,99204,Facility,6168,123.477,85.888,89.1683,0.865921
+Washington,West,WA,New patient visit (moderate complexity),Office visits,99204,Facility,35989,131.863,94.1193,91.1371,0.861541
+Wisconsin,Midwest,WI,New patient visit (moderate complexity),Office visits,99204,Facility,37197,120.941,87.4337,91.8966,0.797349
+West Virginia,South,WV,New patient visit (moderate complexity),Office visits,99204,Facility,18486,125.034,90.409,90.5885,0.863681
+Wyoming,West,WY,New patient visit (moderate complexity),Office visits,99204,Facility,933,124.206,84.2759,86.7315,0.801715
+Alaska,West,AK,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),22278,194.784,133.514,107.51,0.90457
+Alabama,South,AL,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),168105,145.165,99.9765,111.289,0.918224
+Arkansas,South,AR,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),109898,143.995,99.5675,110.8,0.930645
+Arizona,West,AZ,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),365460,155.512,107.076,109.468,0.947532
+California,West,CA,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),1.19208e+06,173.952,122.324,112.568,0.938156
+Colorado,West,CO,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),165897,160.749,111.109,109.557,0.888985
+Connecticut,Northeast,CT,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),107932,168.191,120.005,111.972,0.876811
+District of Columbia,South,DC,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),31789,178.875,127.57,114.404,0.906383
+Delaware,South,DE,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),55117,157.71,110.658,111.167,0.943901
+Florida,South,FL,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),1.17165e+06,162.356,113.4,111.227,0.946163
+Georgia,South,GA,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),349669,155.65,108.148,110.956,0.919913
+Hawaii,West,HI,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),29639,162.695,111.163,109.391,0.890651
+Iowa,Midwest,IA,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),79209,147.582,102.842,110.638,0.901766
+Idaho,West,ID,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),42910,143.466,97.5203,105.644,0.877814
+Illinois,Midwest,IL,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),413112,163.301,114.575,111.367,0.910889
+Indiana,Midwest,IN,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),226132,150.749,103.059,110.691,0.911967
+Kansas,Midwest,KS,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),104400,148.549,102.125,110.114,0.927921
+Kentucky,South,KY,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),144417,149.903,103.996,110.386,0.904263
+Louisiana,South,LA,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),139450,148.283,102.789,109.858,0.91341
+Massachusetts,Northeast,MA,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),264406,164.897,116.517,110.617,0.91788
+Maryland,South,MD,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),328439,169.264,119.049,112.409,0.948322
+Maine,Northeast,ME,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),28491,144.963,99.2569,100.588,0.861956
+Michigan,Midwest,MI,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),234347,155.912,107.735,108.651,0.869476
+Minnesota,Midwest,MN,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),121088,155.068,109.892,112.16,0.810155
+Missouri,Midwest,MO,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),173182,152.336,104.532,109.524,0.900769
+Mississippi,South,MS,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),119215,143.816,99.8066,109.559,0.938657
+Montana,West,MT,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),30271,154.499,104.712,105.089,0.903439
+North Carolina,South,NC,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),389087,150.066,102.71,108.189,0.911074
+North Dakota,Midwest,ND,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),15531,145.45,99.439,103.045,0.846822
+Nebraska,Midwest,NE,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),62449,146.689,101.979,111.016,0.9114
+New Hampshire,Northeast,NH,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),52996,151.504,103.6,102.651,0.906163
+New Jersey,Northeast,NJ,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),393185,175.939,125.957,115.145,0.92969
+New Mexico,West,NM,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),49042,149.336,99.8925,104.034,0.901085
+Nevada,West,NV,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),109556,155.813,106.841,109.123,0.926732
+New York,Northeast,NY,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),746895,178.982,129.567,115.498,0.919106
+Ohio,Midwest,OH,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),333928,150.305,103.489,107.718,0.883011
+Oklahoma,South,OK,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),156536,148.69,102.537,110.486,0.931537
+Oregon,West,OR,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),121084,155.228,106.281,107.028,0.902151
+Pennsylvania,Northeast,PA,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),447034,159.194,111.224,111.199,0.900081
+Rhode Island,Northeast,RI,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),30957,160.374,112.309,109.987,0.861582
+South Carolina,South,SC,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),270987,151.289,104.611,110.336,0.94878
+South Dakota,Midwest,SD,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),23410,148.296,102.391,107.439,0.890816
+Tennessee,South,TN,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),290719,147.083,101.882,110.545,0.923294
+Texas,South,TX,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),857571,157.428,109.45,111.716,0.923464
+Utah,West,UT,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),77263,150.926,104.259,108.435,0.876086
+Virginia,South,VA,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),357086,158.045,109.517,108.956,0.935822
+Vermont,Northeast,VT,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),10577,143.678,95.6973,99.1917,0.866976
+Washington,West,WA,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),207300,162.788,111.485,108.61,0.904983
+Wisconsin,Midwest,WI,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),115287,148.844,101.995,108.493,0.841248
+West Virginia,South,WV,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),35048,144.911,98.4649,103.414,0.871319
+Wyoming,West,WY,New patient visit (moderate complexity),Office visits,99204,Non-facility (office and other),17606,154.098,103.571,105.356,0.908497
+Alaska,West,AK,Established patient visit (low complexity),Office visits,99213,Facility,23087,79.6161,57.4582,43.5668,0.952571
+Alabama,South,AL,Established patient visit (low complexity),Office visits,99213,Facility,47326,56.1072,40.3648,43.5227,0.941068
+Arkansas,South,AR,Established patient visit (low complexity),Office visits,99213,Facility,64746,57.0837,41.1739,44.0103,0.971319
+Arizona,West,AZ,Established patient visit (low complexity),Office visits,99213,Facility,62821,60.0077,44.0018,44.7664,0.915856
+California,West,CA,Established patient visit (low complexity),Office visits,99213,Facility,291977,66.2927,48.5577,45.5799,0.934409
+Colorado,West,CO,Established patient visit (low complexity),Office visits,99213,Facility,41882,61.2029,44.2681,44.2092,0.878898
+Connecticut,Northeast,CT,Established patient visit (low complexity),Office visits,99213,Facility,39858,64.1643,47.0216,44.5743,0.905891
+District of Columbia,South,DC,Established patient visit (low complexity),Office visits,99213,Facility,11686,68.7765,50.2961,44.8684,0.91631
+Delaware,South,DE,Established patient visit (low complexity),Office visits,99213,Facility,17071,60.5472,43.8701,44.0122,0.932107
+Florida,South,FL,Established patient visit (low complexity),Office visits,99213,Facility,162790,63.5735,46.5538,45.1296,0.92416
+Georgia,South,GA,Established patient visit (low complexity),Office visits,99213,Facility,81589,59.8481,43.4095,44.2037,0.930652
+Hawaii,West,HI,Established patient visit (low complexity),Office visits,99213,Facility,17866,62.3893,44.0755,44.2173,0.964346
+Iowa,Midwest,IA,Established patient visit (low complexity),Office visits,99213,Facility,96041,58.2786,41.4418,44.0688,0.958643
+Idaho,West,ID,Established patient visit (low complexity),Office visits,99213,Facility,62489,56.8411,40.1229,42.514,0.963674
+Illinois,Midwest,IL,Established patient visit (low complexity),Office visits,99213,Facility,196883,63.9994,46.339,44.5812,0.935236
+Indiana,Midwest,IN,Established patient visit (low complexity),Office visits,99213,Facility,95707,57.7257,41.5339,43.9618,0.943066
+Kansas,Midwest,KS,Established patient visit (low complexity),Office visits,99213,Facility,61848,57.7971,41.9445,44.5262,0.947694
+Kentucky,South,KY,Established patient visit (low complexity),Office visits,99213,Facility,88548,57.5764,41.3736,43.2484,0.946052
+Louisiana,South,LA,Established patient visit (low complexity),Office visits,99213,Facility,78978,60.1629,43.7164,45.1152,0.917927
+Massachusetts,Northeast,MA,Established patient visit (low complexity),Office visits,99213,Facility,228014,64.843,46.2711,43.9133,0.941613
+Maryland,South,MD,Established patient visit (low complexity),Office visits,99213,Facility,65738,63.9326,47.0842,45.3854,0.919605
+Maine,Northeast,ME,Established patient visit (low complexity),Office visits,99213,Facility,34600,59.0461,41.4639,41.885,0.922948
+Michigan,Midwest,MI,Established patient visit (low complexity),Office visits,99213,Facility,147551,61.0645,43.5726,43.4,0.902515
+Minnesota,Midwest,MN,Established patient visit (low complexity),Office visits,99213,Facility,98846,58.6851,41.3483,42.258,0.928272
+Missouri,Midwest,MO,Established patient visit (low complexity),Office visits,99213,Facility,134988,59.3006,42.72,44.2428,0.952329
+Mississippi,South,MS,Established patient visit (low complexity),Office visits,99213,Facility,59308,57.3174,40.7309,42.6173,0.96589
+Montana,West,MT,Established patient visit (low complexity),Office visits,99213,Facility,54216,59.7337,42.3117,42.6762,0.977663
+North Carolina,South,NC,Established patient visit (low complexity),Office visits,99213,Facility,110673,58.7053,42.1885,43.663,0.931935
+North Dakota,Midwest,ND,Established patient visit (low complexity),Office visits,99213,Facility,59286,57.5899,40.6279,41.9953,0.9734
+Nebraska,Midwest,NE,Established patient visit (low complexity),Office visits,99213,Facility,46055,57.7372,41.3002,44.2423,0.940984
+New Hampshire,Northeast,NH,Established patient visit (low complexity),Office visits,99213,Facility,54557,60.4481,42.8237,42.6986,0.958099
+New Jersey,Northeast,NJ,Established patient visit (low complexity),Office visits,99213,Facility,60663,66.5787,49.319,46.1026,0.893279
+New Mexico,West,NM,Established patient visit (low complexity),Office visits,99213,Facility,39764,60.3103,42.9887,43.1989,0.94827
+Nevada,West,NV,Established patient visit (low complexity),Office visits,99213,Facility,12333,59.4023,44.3294,45.1453,0.932295
+New York,Northeast,NY,Established patient visit (low complexity),Office visits,99213,Facility,232949,65.5054,47.5239,44.7905,0.905752
+Ohio,Midwest,OH,Established patient visit (low complexity),Office visits,99213,Facility,250197,59.275,42.2036,43.3749,0.934612
+Oklahoma,South,OK,Established patient visit (low complexity),Office visits,99213,Facility,68696,59.1268,42.6312,44.575,0.96748
+Oregon,West,OR,Established patient visit (low complexity),Office visits,99213,Facility,40317,62.0545,44.0378,43.3602,0.924002
+Pennsylvania,Northeast,PA,Established patient visit (low complexity),Office visits,99213,Facility,197384,61.415,44.3456,44.3831,0.918246
+Rhode Island,Northeast,RI,Established patient visit (low complexity),Office visits,99213,Facility,11231,62.7064,45.8924,44.9032,0.905262
+South Carolina,South,SC,Established patient visit (low complexity),Office visits,99213,Facility,62776,59.3416,42.8782,44.365,0.950475
+South Dakota,Midwest,SD,Established patient visit (low complexity),Office visits,99213,Facility,61441,57.4935,40.2738,41.9572,0.970215
+Tennessee,South,TN,Established patient visit (low complexity),Office visits,99213,Facility,61215,57.7104,41.3276,43.3068,0.925149
+Texas,South,TX,Established patient visit (low complexity),Office visits,99213,Facility,237389,60.4077,43.6156,43.9841,0.930317
+Utah,West,UT,Established patient visit (low complexity),Office visits,99213,Facility,21846,60.7519,44.5993,45.0299,0.932161
+Virginia,South,VA,Established patient visit (low complexity),Office visits,99213,Facility,123928,60.3775,43.0593,43.4199,0.947929
+Vermont,Northeast,VT,Established patient visit (low complexity),Office visits,99213,Facility,40803,60.0298,40.7562,42.1309,0.97907
+Washington,West,WA,Established patient visit (low complexity),Office visits,99213,Facility,106122,63.2325,44.7753,43.3662,0.949417
+Wisconsin,Midwest,WI,Established patient visit (low complexity),Office visits,99213,Facility,154658,58.3294,41.1474,43.0616,0.93957
+West Virginia,South,WV,Established patient visit (low complexity),Office visits,99213,Facility,75513,59.4975,41.8968,42.1288,0.95275
+Wyoming,West,WY,Established patient visit (low complexity),Office visits,99213,Facility,5685,58.5579,40.1407,40.8843,0.951803
+Alaska,West,AK,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),147880,102.407,70.4269,57.4212,0.980802
+Alabama,South,AL,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),819975,78.1432,53.313,59.7039,0.983754
+Arkansas,South,AR,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),718966,75.866,51.2094,58.2861,0.99055
+Arizona,West,AZ,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),1.58778e+06,83.1572,57.9177,59.1284,0.987413
+California,West,CA,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),6.65662e+06,94.0913,66.6563,61.7335,0.985088
+Colorado,West,CO,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),811770,84.5976,57.4278,58.0563,0.974354
+Connecticut,Northeast,CT,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),761228,90.3443,63.5786,59.7302,0.978677
+District of Columbia,South,DC,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),134293,95.7528,67.3836,61.4715,0.966648
+Delaware,South,DE,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),394997,84.0744,58.7051,59.7139,0.993562
+Florida,South,FL,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),5.74054e+06,86.3464,61.2038,60.8702,0.987648
+Georgia,South,GA,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),2.03517e+06,82.159,56.8119,59.1938,0.987294
+Hawaii,West,HI,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),195998,87.4468,59.3089,59.2652,0.974964
+Iowa,Midwest,IA,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),612960,78.0791,52.9104,57.1062,0.988332
+Idaho,West,ID,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),268264,74.0091,49.3845,53.6856,0.980064
+Illinois,Midwest,IL,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),2.29472e+06,86.1301,59.8614,59.0766,0.983917
+Indiana,Midwest,IN,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),1.38318e+06,79.9459,54.1517,58.2953,0.986175
+Kansas,Midwest,KS,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),640559,78.1507,53.094,58.0659,0.988215
+Kentucky,South,KY,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),958044,78.2481,53.2237,57.785,0.982254
+Louisiana,South,LA,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),760577,79.8136,54.8363,59.323,0.980979
+Massachusetts,Northeast,MA,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),1.75356e+06,88.5172,61.469,58.7586,0.978398
+Maryland,South,MD,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),1.82078e+06,88.904,61.675,60.2628,0.988144
+Maine,Northeast,ME,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),169054,74.9289,50.7632,52.2001,0.966502
+Michigan,Midwest,MI,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),1.52994e+06,82.4271,56.6218,58.6303,0.976345
+Minnesota,Midwest,MN,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),600607,81.8206,56.0193,56.9507,0.95717
+Missouri,Midwest,MO,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),986918,79.5662,54.0528,57.7329,0.983058
+Mississippi,South,MS,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),691840,76.1229,52.2125,57.9382,0.990356
+Montana,West,MT,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),185659,81.1896,54.0615,54.9213,0.981348
+North Carolina,South,NC,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),1.92231e+06,79.9095,54.2932,57.394,0.982502
+North Dakota,Midwest,ND,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),119214,74.2002,50.0116,51.9681,0.978023
+Nebraska,Midwest,NE,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),435581,77.5721,52.1293,57.5161,0.986558
+New Hampshire,Northeast,NH,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),322223,80.536,55.3019,54.9699,0.983161
+New Jersey,Northeast,NJ,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),2.69343e+06,93.9188,67.0298,62.2703,0.98991
+New Mexico,West,NM,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),299655,79.4568,53.9078,56.7894,0.981455
+Nevada,West,NV,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),582350,83.4263,58.0891,59.3881,0.983924
+New York,Northeast,NY,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),5.20211e+06,95.0948,68.6013,61.9287,0.983947
+Ohio,Midwest,OH,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),2.22361e+06,78.4482,52.5876,56.3934,0.981161
+Oklahoma,South,OK,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),801534,77.7561,52.8708,58.0393,0.987355
+Oregon,West,OR,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),534072,82.9115,56.0696,57.128,0.970015
+Pennsylvania,Northeast,PA,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),2.7967e+06,84.0453,57.8636,59.0413,0.982798
+Rhode Island,Northeast,RI,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),228823,84.7652,58.4963,58.7059,0.978424
+South Carolina,South,SC,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),1.40879e+06,81.0226,56.0359,59.26,0.991002
+South Dakota,Midwest,SD,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),164409,76.1878,52.2466,54.4088,0.983407
+Tennessee,South,TN,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),1.52087e+06,77.8732,53.3011,58.2981,0.984569
+Texas,South,TX,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),4.08034e+06,83.7548,57.8516,59.571,0.98148
+Utah,West,UT,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),399986,81.2588,55.1497,57.8288,0.975359
+Virginia,South,VA,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),1.98423e+06,84.7473,58.3745,58.6071,0.988749
+Vermont,Northeast,VT,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),90979,75.6631,50.3201,52.2493,0.967916
+Washington,West,WA,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),963414,85.9819,58.4135,56.9281,0.972425
+Wisconsin,Midwest,WI,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),713032,78.7242,52.6098,55.8665,0.972475
+West Virginia,South,WV,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),328568,76.0247,51.2219,55.1933,0.981021
+Wyoming,West,WY,Established patient visit (low complexity),Office visits,99213,Non-facility (office and other),147517,83.0496,55.1506,56.2927,0.991892
+Alaska,West,AK,Established patient visit (moderate complexity),Office visits,99214,Facility,23913,117.165,84.2992,63.7773,0.961736
+Alabama,South,AL,Established patient visit (moderate complexity),Office visits,99214,Facility,103634,85.1206,60.9814,65.4542,0.972364
+Arkansas,South,AR,Established patient visit (moderate complexity),Office visits,99214,Facility,133950,84.4843,60.8944,65.6705,0.986099
+Arizona,West,AZ,Established patient visit (moderate complexity),Office visits,99214,Facility,92991,88.4042,65.1151,66.1723,0.920767
+California,West,CA,Established patient visit (moderate complexity),Office visits,99214,Facility,598132,97.2574,71.4362,67.6201,0.962493
+Colorado,West,CO,Established patient visit (moderate complexity),Office visits,99214,Facility,91674,89.7252,65.1522,65.6386,0.925748
+Connecticut,Northeast,CT,Established patient visit (moderate complexity),Office visits,99214,Facility,71338,94.7756,70.0043,66.812,0.937719
+District of Columbia,South,DC,Established patient visit (moderate complexity),Office visits,99214,Facility,25589,102.785,75.735,67.5433,0.95162
+Delaware,South,DE,Established patient visit (moderate complexity),Office visits,99214,Facility,34492,89.8805,65.6036,65.9514,0.968949
+Florida,South,FL,Established patient visit (moderate complexity),Office visits,99214,Facility,329855,92.6286,68.2947,67.0258,0.951069
+Georgia,South,GA,Established patient visit (moderate complexity),Office visits,99214,Facility,110651,89.2345,65.3756,66.3706,0.938808
+Hawaii,West,HI,Established patient visit (moderate complexity),Office visits,99214,Facility,26355,89.7093,62.6263,66.0103,0.969987
+Iowa,Midwest,IA,Established patient visit (moderate complexity),Office visits,99214,Facility,189506,85.8438,61.0953,64.852,0.979088
+Idaho,West,ID,Established patient visit (moderate complexity),Office visits,99214,Facility,99318,84.5818,60.6126,63.9508,0.981272
+Illinois,Midwest,IL,Established patient visit (moderate complexity),Office visits,99214,Facility,382267,94.6131,68.8722,66.244,0.960512
+Indiana,Midwest,IN,Established patient visit (moderate complexity),Office visits,99214,Facility,166309,85.9346,62.4953,65.8796,0.956268
+Kansas,Midwest,KS,Established patient visit (moderate complexity),Office visits,99214,Facility,126316,85.3052,61.6323,65.9771,0.970621
+Kentucky,South,KY,Established patient visit (moderate complexity),Office visits,99214,Facility,134650,86.9068,63.3187,65.5258,0.958307
+Louisiana,South,LA,Established patient visit (moderate complexity),Office visits,99214,Facility,166328,88.2687,63.8193,66.1553,0.965616
+Massachusetts,Northeast,MA,Established patient visit (moderate complexity),Office visits,99214,Facility,506922,95.7746,68.6741,65.4319,0.974288
+Maryland,South,MD,Established patient visit (moderate complexity),Office visits,99214,Facility,127895,93.3629,68.085,67.0446,0.942351
+Maine,Northeast,ME,Established patient visit (moderate complexity),Office visits,99214,Facility,68328,86.3551,61.247,63.0806,0.963865
+Michigan,Midwest,MI,Established patient visit (moderate complexity),Office visits,99214,Facility,265450,90.5435,65.0428,65.5355,0.938896
+Minnesota,Midwest,MN,Established patient visit (moderate complexity),Office visits,99214,Facility,159262,87.5361,62.3231,63.7256,0.944959
+Missouri,Midwest,MO,Established patient visit (moderate complexity),Office visits,99214,Facility,267069,87.7489,63.4044,65.7382,0.972614
+Mississippi,South,MS,Established patient visit (moderate complexity),Office visits,99214,Facility,115699,86.8969,62.7296,65.2006,0.978902
+Montana,West,MT,Established patient visit (moderate complexity),Office visits,99214,Facility,108005,87.6558,62.375,64.0648,0.988991
+North Carolina,South,NC,Established patient visit (moderate complexity),Office visits,99214,Facility,197451,86.5273,62.6262,65.1653,0.954313
+North Dakota,Midwest,ND,Established patient visit (moderate complexity),Office visits,99214,Facility,92478,84.856,60.4527,63.4919,0.981455
+Nebraska,Midwest,NE,Established patient visit (moderate complexity),Office visits,99214,Facility,87746,85.497,61.7731,66.7169,0.967018
+New Hampshire,Northeast,NH,Established patient visit (moderate complexity),Office visits,99214,Facility,104517,89.5511,63.9304,63.7063,0.982252
+New Jersey,Northeast,NJ,Established patient visit (moderate complexity),Office visits,99214,Facility,85224,97.6909,72.5869,68.0062,0.901237
+New Mexico,West,NM,Established patient visit (moderate complexity),Office visits,99214,Facility,78483,88.4432,62.783,63.9509,0.973497
+Nevada,West,NV,Established patient visit (moderate complexity),Office visits,99214,Facility,29164,87.5355,63.8499,65.0804,0.968489
+New York,Northeast,NY,Established patient visit (moderate complexity),Office visits,99214,Facility,368056,96.1962,69.987,66.3855,0.935817
+Ohio,Midwest,OH,Established patient visit (moderate complexity),Office visits,99214,Facility,417612,86.7049,62.0151,64.7589,0.95736
+Oklahoma,South,OK,Established patient visit (moderate complexity),Office visits,99214,Facility,152106,86.7515,62.8135,66.5617,0.984478
+Oregon,West,OR,Established patient visit (moderate complexity),Office visits,99214,Facility,90241,90.2043,64.488,64.4212,0.963143
+Pennsylvania,Northeast,PA,Established patient visit (moderate complexity),Office visits,99214,Facility,366479,91.0134,65.973,66.0295,0.948682
+Rhode Island,Northeast,RI,Established patient visit (moderate complexity),Office visits,99214,Facility,21632,92.9789,68.0072,66.6808,0.943463
+South Carolina,South,SC,Established patient visit (moderate complexity),Office visits,99214,Facility,108732,87.9004,63.8926,66.1271,0.967388
+South Dakota,Midwest,SD,Established patient visit (moderate complexity),Office visits,99214,Facility,107949,86.4254,61.0364,63.4324,0.985132
+Tennessee,South,TN,Established patient visit (moderate complexity),Office visits,99214,Facility,129681,85.373,61.5133,64.8448,0.955884
+Texas,South,TX,Established patient visit (moderate complexity),Office visits,99214,Facility,426517,89.5129,64.4203,65.0879,0.956309
+Utah,West,UT,Established patient visit (moderate complexity),Office visits,99214,Facility,33199,89.0517,64.7477,65.6754,0.922528
+Virginia,South,VA,Established patient visit (moderate complexity),Office visits,99214,Facility,236381,89.3237,63.4696,64.3242,0.968542
+Vermont,Northeast,VT,Established patient visit (moderate complexity),Office visits,99214,Facility,45780,87.4384,61.2231,64.1254,0.979292
+Washington,West,WA,Established patient visit (moderate complexity),Office visits,99214,Facility,215735,94.429,67.1346,64.8262,0.970825
+Wisconsin,Midwest,WI,Established patient visit (moderate complexity),Office visits,99214,Facility,252949,86.5549,61.6603,64.457,0.963534
+West Virginia,South,WV,Established patient visit (moderate complexity),Office visits,99214,Facility,111290,88.6174,63.4773,63.9901,0.974158
+Wyoming,West,WY,Established patient visit (moderate complexity),Office visits,99214,Facility,9623,87.9683,63.4531,63.6374,0.96737
+Alaska,West,AK,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),187637,146.318,101.379,81.9833,0.984641
+Alabama,South,AL,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),1.48871e+06,110.228,76.124,85.4624,0.992375
+Arkansas,South,AR,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),1.04666e+06,104.957,71.0459,83.0012,0.993649
+Arizona,West,AZ,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),2.6144e+06,117.872,83.724,85.8803,0.992088
+California,West,CA,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),9.53665e+06,132.307,94.5555,88.1714,0.989301
+Colorado,West,CO,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),1.17214e+06,115.553,79.1985,84.0848,0.980452
+Connecticut,Northeast,CT,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),979623,127.977,91.1655,84.9727,0.983416
+District of Columbia,South,DC,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),209480,136.099,96.961,87.9167,0.9808
+Delaware,South,DE,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),551751,118.293,82.8951,85.0296,0.994389
+Florida,South,FL,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),9.40161e+06,122.172,87.4522,87.4771,0.993036
+Georgia,South,GA,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),2.98535e+06,117.23,81.5457,84.8817,0.991464
+Hawaii,West,HI,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),266557,119.747,81.5511,84.9754,0.981974
+Iowa,Midwest,IA,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),776974,109.809,75.2122,81.4506,0.989097
+Idaho,West,ID,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),321116,104.065,71.3204,77.2654,0.977553
+Illinois,Midwest,IL,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),3.48703e+06,122.243,85.6487,84.4508,0.989491
+Indiana,Midwest,IN,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),2.01014e+06,113.38,77.2373,83.41,0.990934
+Kansas,Midwest,KS,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),882528,108.806,73.7423,82.5943,0.990976
+Kentucky,South,KY,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),1.27808e+06,110.631,75.8068,82.0831,0.988269
+Louisiana,South,LA,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),1.25456e+06,112.306,78.1572,84.5649,0.989965
+Massachusetts,Northeast,MA,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),2.48452e+06,123.794,87.0256,84.0836,0.98586
+Maryland,South,MD,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),2.90549e+06,121.362,83.8114,86.1027,0.991805
+Maine,Northeast,ME,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),223493,99.4911,67.8253,73.8129,0.969587
+Michigan,Midwest,MI,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),2.0581e+06,114.245,78.8111,83.123,0.983316
+Minnesota,Midwest,MN,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),967283,115.173,79.6976,81.3445,0.974885
+Missouri,Midwest,MO,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),1.4012e+06,111.004,75.384,81.9767,0.988963
+Mississippi,South,MS,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),1.12942e+06,107.935,74.4046,82.2726,0.994106
+Montana,West,MT,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),225716,109.239,73.4996,78.9629,0.984773
+North Carolina,South,NC,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),3.34969e+06,112.796,77.2759,82.0102,0.990333
+North Dakota,Midwest,ND,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),159820,101.829,68.4241,73.8191,0.982637
+Nebraska,Midwest,NE,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),589606,107.903,73.3559,83.5844,0.988735
+New Hampshire,Northeast,NH,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),469671,112.595,78.1691,78.4927,0.988213
+New Jersey,Northeast,NJ,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),3.55248e+06,131.919,94.1873,88.7682,0.992265
+New Mexico,West,NM,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),407418,110.701,75.6442,80.5716,0.984745
+Nevada,West,NV,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),830687,117.772,83.0701,85.66,0.988652
+New York,Northeast,NY,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),5.91066e+06,133.624,96.7897,87.6312,0.98647
+Ohio,Midwest,OH,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),2.95622e+06,108.473,72.7121,80.6567,0.985694
+Oklahoma,South,OK,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),1.30635e+06,108.749,73.8306,82.7408,0.992931
+Oregon,West,OR,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),801283,114.292,77.4936,81.7426,0.980308
+Pennsylvania,Northeast,PA,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),3.96543e+06,118.706,81.8302,84.3245,0.988671
+Rhode Island,Northeast,RI,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),273360,115.862,80.13,84.2352,0.98134
+South Carolina,South,SC,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),2.41057e+06,114.844,80.2137,84.8689,0.995129
+South Dakota,Midwest,SD,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),178461,106.483,73.2841,77.2227,0.98361
+Tennessee,South,TN,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),2.4452e+06,110.277,76.0572,83.4496,0.990311
+Texas,South,TX,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),6.92926e+06,118.538,82.9979,85.5652,0.989943
+Utah,West,UT,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),619040,113.217,78.6137,82.6348,0.984017
+Virginia,South,VA,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),3.16828e+06,119.612,82.7912,83.1867,0.992535
+Vermont,Northeast,VT,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),114668,106.544,72.6133,75.6412,0.975477
+Washington,West,WA,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),1.56169e+06,121.997,83.7912,81.7339,0.9826
+Wisconsin,Midwest,WI,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),1.02358e+06,112.053,75.3141,80.1123,0.982272
+West Virginia,South,WV,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),332735,107.291,72.6247,77.7069,0.982406
+Wyoming,West,WY,Established patient visit (moderate complexity),Office visits,99214,Non-facility (office and other),145843,116.385,80.4625,82.3497,0.99014
+Alaska,West,AK,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,51122,99.2884,78.5735,59.5329,0.959606
+Alabama,South,AL,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,572689,71.292,56.3139,59.7615,0.979778
+Arkansas,South,AR,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,382342,70.7531,55.7307,59.7652,0.98788
+Arizona,West,AZ,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,579801,74.0754,58.4812,59.459,0.973122
+California,West,CA,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,3.19443e+06,79.7492,63.0918,59.9023,0.974358
+Colorado,West,CO,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,261610,75.1918,59.3249,58.817,0.939192
+Connecticut,Northeast,CT,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,337082,79.16,62.5555,58.7029,0.962938
+District of Columbia,South,DC,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,97242,82.2695,65.2507,60.0207,0.964028
+Delaware,South,DE,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,164261,75.1755,59.3772,59.1512,0.987398
+Florida,South,FL,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,3.7831e+06,77.0111,61.0501,59.3797,0.987345
+Georgia,South,GA,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,892353,74.3184,58.8401,59.4333,0.975557
+Hawaii,West,HI,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,53880,76.3866,60.1572,59.7315,0.94059
+Iowa,Midwest,IA,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,268558,70.803,55.824,58.7712,0.970777
+Idaho,West,ID,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,80942,71.4771,56.2904,58.9393,0.953164
+Illinois,Midwest,IL,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,1.48142e+06,78.0094,61.696,59.4458,0.978326
+Indiana,Midwest,IN,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,791033,71.3443,56.3069,59.0486,0.982127
+Kansas,Midwest,KS,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,304716,71.0839,56.2146,58.8413,0.976447
+Kentucky,South,KY,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,535008,73.0782,57.8176,59.2065,0.980068
+Louisiana,South,LA,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,564398,72.534,57.2616,59.1001,0.980599
+Massachusetts,Northeast,MA,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,792972,77.8937,61.4455,58.6766,0.96355
+Maryland,South,MD,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,560623,78.2323,61.7933,58.9877,0.970993
+Maine,Northeast,ME,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,101509,74.1684,58.4573,58.7197,0.951334
+Michigan,Midwest,MI,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,1.24234e+06,76.7981,60.8603,59.6721,0.976206
+Minnesota,Midwest,MN,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,324894,72.4053,57.2033,58.2639,0.940371
+Missouri,Midwest,MO,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,768850,73.471,57.9911,59.3242,0.977456
+Mississippi,South,MS,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,333534,70.4844,55.5638,58.4922,0.985911
+Montana,West,MT,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,76895,74.3003,58.5471,58.5981,0.959139
+North Carolina,South,NC,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,760559,72.5632,57.2217,58.8296,0.9657
+North Dakota,Midwest,ND,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,98184,73.5448,57.8988,59.1966,0.970637
+Nebraska,Midwest,NE,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,202572,71.0922,56.1313,59.3331,0.970401
+New Hampshire,Northeast,NH,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,160118,74.8776,59.1036,58.6295,0.972383
+New Jersey,Northeast,NJ,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,1.71912e+06,81.2042,64.4139,59.6588,0.988611
+New Mexico,West,NM,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,112958,72.9911,57.6917,57.8655,0.953903
+Nevada,West,NV,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,520801,72.3324,57.2395,58.1758,0.989877
+New York,Northeast,NY,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,2.35853e+06,83.4236,66.0776,59.7823,0.974487
+Ohio,Midwest,OH,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,1.20029e+06,72.5436,57.2754,58.363,0.970049
+Oklahoma,South,OK,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,423790,71.8808,56.6586,59.1419,0.982935
+Oregon,West,OR,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,173854,75.4763,59.222,58.8651,0.925414
+Pennsylvania,Northeast,PA,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,1.68327e+06,75.1996,59.4205,59.1586,0.973322
+Rhode Island,Northeast,RI,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,85531,76.8928,60.5785,58.9761,0.955314
+South Carolina,South,SC,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,561766,73.2316,57.8654,59.3813,0.980616
+South Dakota,Midwest,SD,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,89827,72.4347,57.0566,59.1512,0.966547
+Tennessee,South,TN,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,771499,71.0565,56.1982,59.0481,0.979388
+Texas,South,TX,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,3.02027e+06,74.4709,58.8931,59.4239,0.981266
+Utah,West,UT,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,94246,72.9437,57.3163,58.7245,0.924506
+Virginia,South,VA,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,789149,75.4976,59.5749,59.245,0.977998
+Vermont,Northeast,VT,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,39753,73.2276,57.5725,58.5793,0.94823
+Washington,West,WA,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,360054,77.2337,60.8667,58.9029,0.942445
+Wisconsin,Midwest,WI,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,441469,71.3394,56.2638,58.8343,0.953566
+West Virginia,South,WV,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,249936,74.7099,59.2873,59.2079,0.978663
+Wyoming,West,WY,Hospital follow-up visit (moderate),Hospital and emergency visits,99232,Facility,33993,73.5187,57.6969,58.4079,0.96764
+Alaska,West,AK,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,22438,224.521,170.187,127.038,0.98819
+Alabama,South,AL,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,110200,158.337,121.981,128.206,0.988666
+Arkansas,South,AR,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,95327,158.623,122.476,129.278,0.993695
+Arizona,West,AZ,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,174039,165.149,127.256,127.763,0.990313
+California,West,CA,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,857288,175.075,134.292,127.801,0.98797
+Colorado,West,CO,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,114387,168.793,129.073,127.206,0.985261
+Connecticut,Northeast,CT,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,102284,174.859,135.834,128.868,0.98686
+District of Columbia,South,DC,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,29592,180.635,139.328,129.3,0.981988
+Delaware,South,DE,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,46063,169.322,130.827,128.876,0.993075
+Florida,South,FL,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,672607,174.661,135.561,128.692,0.992771
+Georgia,South,GA,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,237075,167.561,129.956,128.807,0.987531
+Hawaii,West,HI,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,25440,166.078,124.642,126.922,0.987814
+Iowa,Midwest,IA,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,71597,155.711,118.86,125.183,0.989706
+Idaho,West,ID,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,29404,157.954,118.819,124.105,0.986668
+Illinois,Midwest,IL,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,438113,175.819,135.505,128.907,0.993545
+Indiana,Midwest,IN,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,200458,160.764,124.109,128.254,0.989813
+Kansas,Midwest,KS,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,82855,158.042,121.191,125.923,0.991008
+Kentucky,South,KY,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,146401,163.511,125.897,127.267,0.991674
+Louisiana,South,LA,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,145057,165.754,127.155,128.094,0.986543
+Massachusetts,Northeast,MA,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,283850,172.139,133.156,129.16,0.986757
+Maryland,South,MD,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,188092,173.838,134.447,127.041,0.989936
+Maine,Northeast,ME,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,36072,167.03,128.373,127.201,0.982396
+Michigan,Midwest,MI,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,374366,172.501,133.579,129.813,0.989737
+Minnesota,Midwest,MN,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,130301,161.401,124.094,127.677,0.989225
+Missouri,Midwest,MO,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,170178,165.258,127.591,128.301,0.992296
+Mississippi,South,MS,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,103590,163.252,126.381,129.761,0.991988
+Montana,West,MT,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,28606,169.611,127.785,126.178,0.988709
+North Carolina,South,NC,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,297322,160.677,123.141,126.242,0.988524
+North Dakota,Midwest,ND,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,20548,163.511,123.902,128.076,0.991337
+Nebraska,Midwest,NE,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,32569,155.166,118.937,125.929,0.984187
+New Hampshire,Northeast,NH,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,44715,164.511,125.61,124.434,0.987834
+New Jersey,Northeast,NJ,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,280913,178.901,139.425,129.983,0.99156
+New Mexico,West,NM,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,45592,166.978,127.089,125.691,0.983572
+Nevada,West,NV,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,76181,165.917,128.571,128.081,0.992833
+New York,Northeast,NY,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,567592,181.472,141.311,129.77,0.986478
+Ohio,Midwest,OH,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,397977,166.394,128.195,129.05,0.992525
+Oklahoma,South,OK,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,134117,161.942,124.57,128.176,0.992596
+Oregon,West,OR,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,77593,167.082,126.805,126.345,0.980771
+Pennsylvania,Northeast,PA,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,500242,169.359,130.402,128.758,0.991614
+Rhode Island,Northeast,RI,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,46264,171.122,132.657,129.718,0.993364
+South Carolina,South,SC,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,181713,163.584,126.439,129.351,0.994623
+South Dakota,Midwest,SD,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,21685,159.019,120.598,126.175,0.982061
+Tennessee,South,TN,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,198137,159.37,122.756,127.864,0.991067
+Texas,South,TX,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,575422,168.254,129.374,128.004,0.988959
+Utah,West,UT,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,48880,167.028,125.67,125.91,0.985782
+Virginia,South,VA,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,255156,166.346,128.336,127.769,0.990402
+Vermont,Northeast,VT,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,17332,162.543,122.385,126.416,0.984595
+Washington,West,WA,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,135271,170.766,130.515,127.513,0.986841
+Wisconsin,Midwest,WI,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,132011,158.938,120.783,126.467,0.987622
+West Virginia,South,WV,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,46441,166.748,128.134,126.657,0.98553
+Wyoming,West,WY,Emergency visit (highest level),Hospital and emergency visits,99285,Facility,13225,161.991,122.679,124.995,0.990624

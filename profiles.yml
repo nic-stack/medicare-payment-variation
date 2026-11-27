@@ -1,0 +1,7 @@
+cms_claims_pipeline:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: cms_claims.duckdb
+      threads: 4

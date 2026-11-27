@@ -1,0 +1,3 @@
+procedure_name,areas,cv_all_bills,cv_full_service_only,r_payment_vs_partial_share
+Chest X-ray (2 views),57,0.193063,0.10803,-0.870915
+Heart ultrasound,57,0.156389,0.0911372,-0.898414
