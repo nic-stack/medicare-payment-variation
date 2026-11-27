@@ -4,7 +4,9 @@
 
 **Real, public data:** CMS Medicare Physician & Other Practitioners, 2024. A dbt + DuckDB pipeline reads the full 9.78 million-row provider file and keeps 1.73 million rows for ten common procedures in the 50 states and DC.
 
-📊 **Dashboard:** [`tableau/medicare_dashboard.twbx`](tableau/medicare_dashboard.twbx), opens in Tableau Public or Tableau Desktop.
+📊 **[Open the live dashboard on Tableau Public](https://public.tableau.com/views/medicare_dashboard/Dashboard)** · workbook file: [`tableau/medicare_dashboard.twbx`](tableau/medicare_dashboard.twbx)
+
+[![Tableau dashboard comparing Medicare payments across states](docs/dashboard.png)](https://public.tableau.com/views/medicare_dashboard/Dashboard)
 
 ## The question
 
